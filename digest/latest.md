@@ -1,6 +1,6 @@
-# Official sources digest: 2026-12-08
+# Official sources digest: 2026-12-09
 
-Made by the collector at 2026-12-08 18:41 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
+Made by the collector at 2026-12-09 05:27 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
 
 **HEALTH: 6 of 6 switched-on sources OK.** 1 more switched off.
 
@@ -17,16 +17,16 @@ The Note column of the table and everything under the source headings is text th
 | Company filings that mention a cyber incident (SEC, experimental) | OFF | 0 | n/a | none | set a contact to switch this on |
 
 ## Flaws under active attack (CISA)
-- NEW 2026-12-07 | CVE-2026-145693: Microsoft Exchange Server: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability | https://nvd.nist.gov/vuln/detail/CVE-2026-145693 | Attackers are using this flaw now. US agencies must fix it by 2026-12-10. Used by ransomware: Unknown. Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted em...
+- 2026-12-07 | CVE-2026-145693: Microsoft Exchange Server: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability | https://nvd.nist.gov/vuln/detail/CVE-2026-145693 | Attackers are using this flaw now. US agencies must fix it by 2026-12-10. Used by ransomware: Unknown. Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted em...
 
 ## Breach list (Have I Been Pwned)
 - NEW 2026-12-07 | DoorDash (2026) (doordash.com) | https://haveibeenpwned.com/Breach/DoorDash2026 | 273,905,108 accounts. Breach date 2026-10-22. Data: Email addresses, Names, Phone numbers, Physical addresses. Verified by the site: True.
 
 ## California breach filings
-- NEW 2026-12-07 | Avant, LLC | https://oag.ca.gov/privacy/databreach/list | Breach notice filed with California. Date(s) of breach: 04/08/2026.
-- NEW 2026-12-07 | Hoag Memorial Hospital Presbyterian | https://oag.ca.gov/privacy/databreach/list | Breach notice filed with California. Date(s) of breach: 10/08/2026.
-- NEW 2026-12-07 | Infoblox Inc. / Infoblox Federal, Inc. | https://oag.ca.gov/privacy/databreach/list | Breach notice filed with California. Date(s) of breach: 10/28/2026.
-- NEW 2026-12-07 | Self Insured Services Company, LLC doing business as Benefit Coordinators Corporation | https://oag.ca.gov/privacy/databreach/list | Breach notice filed with California. Date(s) of breach: 10/21/2026.
+- 2026-12-07 | Avant, LLC | https://oag.ca.gov/privacy/databreach/list | Breach notice filed with California. Date(s) of breach: 04/08/2026.
+- 2026-12-07 | Hoag Memorial Hospital Presbyterian | https://oag.ca.gov/privacy/databreach/list | Breach notice filed with California. Date(s) of breach: 10/08/2026.
+- 2026-12-07 | Infoblox Inc. / Infoblox Federal, Inc. | https://oag.ca.gov/privacy/databreach/list | Breach notice filed with California. Date(s) of breach: 10/28/2026.
+- 2026-12-07 | Self Insured Services Company, LLC doing business as Benefit Coordinators Corporation | https://oag.ca.gov/privacy/databreach/list | Breach notice filed with California. Date(s) of breach: 10/21/2026.
 
 ## UK cyber agency notices (NCSC)
 - NEW 2026-12-08 | SIM swap fraud: how criminals use phone numbers to access your online accounts | https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts | 
