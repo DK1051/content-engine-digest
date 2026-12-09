@@ -1,6 +1,6 @@
 # Official sources digest: 2026-12-09
 
-Made by the collector at 2026-12-09 05:27 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
+Made by the collector at 2026-12-09 05:43 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
 
 **HEALTH: 6 of 6 switched-on sources OK.** 1 more switched off.
 
