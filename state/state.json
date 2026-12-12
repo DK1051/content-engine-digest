@@ -1,44 +1,44 @@
 {
  "ca_breach": {
-  "count": 5494,
+  "count": 5502,
   "drop_days": 0,
-  "last_ok": "2026-12-11",
-  "mark": "b0e7147a2b50a1ec",
+  "last_ok": "2026-12-12",
+  "mark": "993869cb3ea3e9e3",
   "unchanged_days": 0
  },
  "ftc": {
   "count": 10,
   "drop_days": 0,
-  "last_ok": "2026-12-11",
+  "last_ok": "2026-12-12",
   "mark": "b92a4b2186d934a2",
-  "unchanged_days": 0
+  "unchanged_days": 1
  },
  "hibp": {
   "count": 1061,
   "drop_days": 0,
-  "last_ok": "2026-12-11",
+  "last_ok": "2026-12-12",
   "mark": "136c6242c97c5f6f",
-  "unchanged_days": 0
+  "unchanged_days": 1
  },
  "ic3": {
   "count": 5,
   "drop_days": 0,
-  "last_ok": "2026-12-11",
+  "last_ok": "2026-12-12",
   "mark": "ea099f9528e56e78",
-  "unchanged_days": 3
+  "unchanged_days": 4
  },
  "kev": {
-  "count": 1825,
+  "count": 1826,
   "drop_days": 0,
-  "last_ok": "2026-12-11",
-  "mark": "0dda2b5aea867f0d",
+  "last_ok": "2026-12-12",
+  "mark": "9adc0e28ef164117",
   "unchanged_days": 0
  },
  "ncsc": {
   "count": 20,
   "drop_days": 0,
-  "last_ok": "2026-12-11",
+  "last_ok": "2026-12-12",
   "mark": "ded0b386b9a2d3e8",
-  "unchanged_days": 1
+  "unchanged_days": 2
  }
 }
