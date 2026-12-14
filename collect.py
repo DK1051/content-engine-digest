@@ -86,7 +86,7 @@ ALSO_SHOWN = 3             # most other outlets named beside one story
 SUMMARY_LIMIT = 220        # longest summary copied from a feed
 SEEN_KEEP_DAYS = 30        # how long the collector remembers what it has shown
 FAIL_DAYS_TO_ALARM = 2     # a source that cannot be read this many days running ends the run with an error
-FETCH_TIMEOUT = 25         # seconds allowed for one feed
+FETCH_TIMEOUT = 40         # seconds allowed for one feed, as before
 RUN_BUDGET_SECONDS = 420   # feeds not reached within this time are skipped, so the job never hangs
 
 # X searches. Every number here is a spending decision, so change them with care.
