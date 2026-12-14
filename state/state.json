@@ -34,7 +34,7 @@
  "ca_breach": {
   "count": 5502,
   "drop_days": 0,
-  "fail_days": 1,
+  "fail_days": 0,
   "fail_seen": "2026-12-14",
   "last_ok": "2026-12-14",
   "mark": "993869cb3ea3e9e3",

@@ -1,8 +1,9 @@
 # Daily research digest: 2026-12-14
 
-Made by the collector at 2026-12-14 13:40 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
+Made by the collector at 2026-12-14 13:41 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
 
 **HEALTH: 40 of 41 switched-on sources OK.** 4 more switched off.
+ATTENTION, a source needs a look: OWASP GenAI Security Project (AI security) has only old items (newest item is 67 days old).
 
 Each item appears in one day's digest only. What an earlier digest showed is left out here and counted.
 
@@ -32,6 +33,10 @@ Nothing new since the last digest.
 Nothing new since the last digest.
 - (2 items an earlier digest already showed are not repeated)
 
+## California breach filings
+Nothing new since the last digest.
+- (6 items an earlier digest already showed are not repeated)
+
 ## UK cyber agency notices (NCSC)
 Nothing new in the window.
 
@@ -46,7 +51,7 @@ Nothing new in the window.
 |---|---|---|---|---|---|
 | Flaws under active attack (CISA) | OK | 1826 | 1 | 2026-12-11 | none |
 | Breach list (Have I Been Pwned) | OK | 1062 | 2 | 2026-12-12 | none |
-| California breach filings | FAILED | 0 | n/a | none | RuntimeError: could not connect: The read operation timed out |
+| California breach filings | OK | 5502 | 6 | 2026-12-11 | none |
 | UK cyber agency notices (NCSC) | OK | 20 | 0 | 2026-12-09 | none |
 | FBI public alerts (IC3) | OK | 5 | 0 | 2026-12-05 | none |
 | US FTC press releases | OK | 10 | 0 | 2026-12-10 | none |
@@ -82,7 +87,7 @@ Nothing new in the window.
 | Schneier on Security (security) | OK | 10 | 3 | 2026-12-14 | none |
 | Microsoft Security blog (security) | OK | 10 | 4 | 2026-12-12 | none |
 | Trail of Bits blog (security) | OK | 20 | 0 | 2026-12-10 | none |
-| OWASP GenAI Security Project (AI security) | OK | 10 | 0 | 2026-10-08 | none |
+| OWASP GenAI Security Project (AI security) | STALE | 10 | 0 | 2026-10-08 | newest item is 67 days old |
 | Embrace The Red (AI security) | OK | 233 | 0 | 2026-10-13 | none |
 | Hacker News: prompt injection, 20 points or more (AI security) | OK | 30 | 1 | 2026-12-10 | none |
 | Hacker News: AI security, 50 points or more (AI security) | OK | 30 | 2 | 2026-12-13 | none |
@@ -94,4 +99,4 @@ Status words: OK = read and passed its checks. STALE = read, but nothing new for
 
 Breach data from Have I Been Pwned (https://haveibeenpwned.com), licence CC BY 4.0.
 
-END OF DIGEST: 0 items shown of 202 in the window, from 40 of 41 switched-on sources. 191 already shown by an earlier digest were not repeated. If this line is missing, the file was cut short.
+END OF DIGEST: 0 items shown of 208 in the window, from 41 of 41 switched-on sources. 197 already shown by an earlier digest were not repeated. If this line is missing, the file was cut short.
