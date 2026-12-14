@@ -1,0 +1,36 @@
+name: Test run of the sources change (test branch only)
+
+# Runs only on the test branch. It never touches main, uses no secret, and the X searches stay off.
+on:
+  push:
+    branches: [sources-fix-test]
+
+permissions:
+  contents: write
+
+jobs:
+  test-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Self-test
+        run: python3 collect.py --selftest | tail -1
+      - name: Collect the feeds
+        id: collect
+        run: |
+          set +e
+          python3 collect.py --out . | tee run-log.txt
+          echo "code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+          echo "exit code ${PIPESTATUS[0]}" >> run-log.txt
+      - name: Save the result on the test branch
+        if: always()
+        run: |
+          n="$(ls test-runs 2>/dev/null | wc -l)"; n=$((n + 1))
+          mkdir -p "test-runs/run-$n"
+          cp digest/latest.md "test-runs/run-$n/digest.md"; cp run-log.txt "test-runs/run-$n/log.txt"
+          git config user.name "collector"
+          git config user.email "collector@users.noreply.github.com"
+          git add digest state test-runs
+          git diff --cached --quiet || git commit -m "Test run $n"
+          git push origin "HEAD:${{ github.ref_name }}"
