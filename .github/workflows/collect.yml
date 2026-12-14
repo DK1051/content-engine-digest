@@ -58,5 +58,6 @@ jobs:
         run: |
           code="${{ steps.collect.outputs.code }}"
           if [ "$code" = "2" ]; then echo "::error::No source could be read today."; exit 1; fi
+          if [ "$code" = "4" ]; then echo "::error::A source needs a look: it returned nothing, has only old items, looks wrong or could not be read two days running, or a news section is empty. The digest was still saved. Its top lines start with ATTENTION and name the source."; exit 1; fi
           if [ "$code" = "3" ]; then echo "::warning::DEGRADED: half or more of the sources are not OK. Read digest/latest.md."; fi
           if [ -z "$code" ]; then echo "::error::The collector did not run."; exit 1; fi
