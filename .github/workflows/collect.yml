@@ -1,14 +1,13 @@
 name: Collect official sources
 
-# Runs once a day at 21:17 UTC (06:17 in Korea), and by hand from the Actions tab.
-# The "push" trigger is only for the first test on the setup branch.
+# Runs every day at 21:17 UTC (06:17 in Korea), and again at 21:47 UTC as a backup,
+# because GitHub sometimes skips a scheduled start. A second run on the same day is harmless:
+# it rewrites the same digest. It can also be started by hand from the Actions tab.
 on:
   schedule:
     - cron: "17 21 * * *"
+    - cron: "47 21 * * *"
   workflow_dispatch:
-  push:
-    branches: [collector-setup]
-    paths: ["collect.py", ".github/workflows/collect.yml"]
 
 permissions:
   contents: write
