@@ -891,7 +891,10 @@ def selftest():
     top, _, _ = build_digest("2099-03-10", now, [bad], {}, {"shown": 0, "held_back": 0, "cut": 0, "off_subject": 0,
                                                           "per_source": {}, "per_platform": {}}, ["Bad site: EMPTY.\n## 2. Cybersecurity"])
     check("outside text: an error message cannot add a heading or a line to the top of the file",
-          top.count("## 1. AI") == 1 and top.count("## 2. Cybersecurity") == 1)
+          [ln for ln in top.splitlines() if ln.startswith("#")].count("## 1. AI") == 1
+          and sum(1 for ln in top.splitlines() if ln.startswith("## ")) == 5
+          and sum(1 for ln in top.splitlines() if ln.startswith("ATTENTION: ")) == 1
+          and sum(1 for ln in top.splitlines() if ln.startswith("NOT READ TODAY")) == 0)
     urls = [s["url"] for s in sources(now)]
     check("every address is https and there are no duplicates", all(u.startswith("https://") for u in urls) and len(set(urls)) == len(urls))
     check("no source sends a key: no address holds a key, token or secret word",
