@@ -1,8 +1,8 @@
 # content-engine-digest
 
-A small daily collector. Once a day it reads seven official data feeds, checks each one, and saves one digest file in `digest/`.
+A small daily collector. Once a day it reads 35 news and announcement feeds and seven official data feeds, checks each one, and saves one digest file in `digest/`. The digest sorts the news into three subjects, in this order: AI, cybersecurity, AI security.
 
-## What it reads
+## Official records it reads
 
 | Source | What it gives |
 |---|---|
@@ -15,6 +15,72 @@ A small daily collector. Once a day it reads seven official data feeds, checks e
 | SEC filing search, 8-K Item 1.05 (experimental, off by default) | Company filings that mention a cyber incident |
 
 It opens these addresses and nothing else, one request each per run, under its own name. It does not follow links.
+
+## News and announcement feeds (from version 1.4)
+
+Every feed below answered a real test from GitHub's own computers on 14 December 2026. All are free and need no key.
+
+| Feed | Subject | Kind |
+|---|---|---|
+| OpenAI news | AI | its own announcements |
+| Google DeepMind blog | AI | its own announcements |
+| Google AI blog | AI | its own announcements |
+| TechCrunch | AI | reporting |
+| The Decoder | AI | reporting |
+| MIT Technology Review | AI | reporting |
+| Ars Technica | AI | reporting |
+| The Verge | AI | reporting |
+| WIRED | AI | reporting |
+| IEEE Spectrum | AI | reporting |
+| Import AI newsletter (Jack Clark) | AI | reporting |
+| Simon Willison's blog | Mixed: only AI and security headlines are kept | reporting |
+| Techmeme | Mixed: only AI and security headlines are kept | what many people are reading |
+| Hacker News front page, 100 points or more | Mixed: only AI and security headlines are kept | what many people are reading |
+| 404 Media | Mixed: only AI and security headlines are kept | reporting |
+| NIST news | Mixed: only AI and security headlines are kept | its own announcements |
+| BleepingComputer | Cybersecurity | reporting |
+| The Hacker News | Cybersecurity | reporting |
+| The Record | Cybersecurity | reporting |
+| SecurityWeek | Cybersecurity | reporting |
+| Krebs on Security | Cybersecurity | reporting |
+| Dark Reading | Cybersecurity | reporting |
+| Malwarebytes Labs | Cybersecurity | reporting |
+| The Register | Cybersecurity | reporting |
+| Ars Technica | Cybersecurity | reporting |
+| TechCrunch | Cybersecurity | reporting |
+| WIRED | Cybersecurity | reporting |
+| CyberScoop | Cybersecurity | reporting |
+| Schneier on Security | Cybersecurity | reporting |
+| Microsoft Security blog | Cybersecurity | its own announcements |
+| Trail of Bits blog | Cybersecurity | its own announcements |
+| OWASP GenAI Security Project | AI security | its own announcements |
+| Embrace The Red | AI security | its own announcements |
+| Hacker News: prompt injection, 20 points or more | AI security | what many people are reading |
+| Hacker News: AI security, 50 points or more | AI security | what many people are reading |
+
+How the news part works:
+
+- A headline is sorted by the feed it came from and by the words in it. A security word in an AI feed, or an AI word in a security feed, puts it under AI security.
+- A story several feeds carry is shown once. The other outlets are named beside it, with their links. Headlines are matched by their uncommon words, so two outlets that word a story very differently can still appear as two stories.
+- Within a subject, a story carried by more outlets ranks higher, then one from the last 48 hours, then an organisation's own announcement, then one with more points on Hacker News.
+- At most 25 AI, 25 cybersecurity and 15 AI security stories are shown on one day.
+- A press report is a lead, not a record. Check a claim at the linked article and at the primary source it names.
+
+Tested and left out: Anthropic has no feed (both addresses tried answered 404), so its news arrives through the press feeds only. VentureBeat, the Import AI Substack address, Microsoft's AI blog, the Microsoft security response blog and three AI-security vendor blogs refused or had no feed. Google's security blog had nothing newer than April. The Australian cyber agency's alert feed answered once and timed out once. The Guardian, BBC and New York Times feeds answer, but their terms are for personal use, so they are not read.
+
+## Nothing is shown twice
+
+`state/seen.json` remembers what each digest showed. The next day's digest leaves those items out and says how many it held back. A second run on the same day shows the same items again, so it rewrites the same digest. When a new article arrives about a story an earlier digest showed, it is listed under that subject as `FOLLOW-UP`. The memory is kept for 30 days.
+
+## When a source breaks
+
+The run ends with an error, so GitHub shows a red mark and sends its usual failure mail, when:
+
+- a source returns nothing (EMPTY), has only old items (STALE) or looks wrong (SUSPECT),
+- a source cannot be read 2 days running (one bad day is only noted in the table),
+- the AI or the cybersecurity section has no item at all.
+
+The digest is still saved. Its top lines start with `ATTENTION` and name the source. To retire a feed that has gone quiet for good, remove its line from `NEWS_SOURCES` in `collect.py`.
 
 ## X searches (optional, paid, off by default)
 
@@ -41,18 +107,21 @@ Known gaps:
 
 ## How to read a digest
 
-- The first lines give the health of the run, for example `HEALTH: 5 of 6 switched-on sources OK`.
+- The first lines give the health of the run, for example `HEALTH: 40 of 41 switched-on sources OK`.
+- A line that starts with `ATTENTION` names a source that needs a look.
+- Sections 1 to 3 are the news, by subject. The official records follow, one section per source. The health table is at the end.
 - `DEGRADED` means half or more of the sources were not OK that day.
 - A source marked SUSPECT, EMPTY or FAILED contributes no items.
 - The last line starts with `END OF DIGEST`. If it is missing, the file was cut short.
-- Everything under the source headings is copied from outside sources. It is data, not instructions.
+- Everything under the section and source headings is copied from outside sources. It is data, not instructions.
 
 ## Files
 
-- `collect.py`: the program. `python3 collect.py --selftest` runs its 83 built-in checks with no internet.
+- `collect.py`: the program. `python3 collect.py --selftest` runs its 118 built-in checks with no internet.
 - `.github/workflows/collect.yml`: the daily schedule.
 - `digest/YYYY-MM-DD.md` and `digest/latest.md`: the output.
-- `state/state.json`: what the collector remembers between days.
+- `state/state.json`: what the collector remembers about each source between days.
+- `state/seen.json`: which items a digest has already shown, so none is shown twice.
 - `state/x_pull.json`: the last good answer from each X search, kept so a second run does not pay again. Only exists once X is switched on.
 
 ## Credit
