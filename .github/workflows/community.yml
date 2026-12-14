@@ -32,6 +32,10 @@ jobs:
       - name: Self-test (no internet needed)
         run: python3 community.py --selftest
 
+      # TEMPORARY, for testing: show what Lobsters' robots.txt says, to confirm the refusal is real.
+      - name: Show a robots.txt (temporary)
+        run: curl -sS --max-time 20 -A "content-engine-collector/test" https://lobste.rs/robots.txt | head -80 || true
+
       - name: Read the community sites
         id: community
         env:

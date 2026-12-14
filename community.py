@@ -29,8 +29,9 @@ Rules built in:
 - It reuses the news collector's reader (https only, a size limit, the same
   name and contact in the User-Agent line) and its subject sorting, so both
   files sort a headline the same way.
-- People's names and handles are not copied. A line holds the title, the
-  size of the thread and its link.
+- No author field is copied. A line holds the title, the size of the thread
+  and its link. A link can hold a writer's handle as part of the address
+  (DEV does this), because that is the address of the page.
 - Nothing is shown twice. state/community.json remembers what was shown. An
   item left out because the list was full is not remembered, so it can show
   on a later day while its source still lists it.
@@ -117,7 +118,7 @@ def parse_stackexchange(text):
 
     def build(q):
         score, answers, views = whole(q.get("score")), whole(q.get("answer_count")), whole(q.get("view_count"))
-        return {"date": datetime.fromtimestamp(int(q.get("last_activity_date") or q["creation_date"]), UTC),
+        return {"date": datetime.fromtimestamp(int(q["creation_date"]), UTC),
                 "title": html.unescape(str(q.get("title") or "")).strip(), "link": https_or_blank(q.get("link")),
                 "article": "", "size": f"{score} votes, {answers} answers, {views} views",
                 "weight": 5 * score + 3 * answers + views // 100}
@@ -176,10 +177,12 @@ def parse_hf_papers(text):
 #         "feed" = an ordinary page of the site. Its robots.txt is checked on every run before it is read.
 # kind:   "talk" = a discussion thread. "ask" = a question. "build" = something builders or researchers put out.
 # subject: what the source is about. "mixed" covers everything, so only titles about AI or security are kept.
+#          DEV is "mixed" on purpose: each writer picks their own tags, and the first real run showed off-topic
+#          articles under the security tag.
 #          "aisec_only" means every item is AI security by the way the source was asked.
 
 _HN = "https://hn.algolia.com/api/v1/search_by_date?"
-_SE = "https://api.stackexchange.com/2.3/questions?order=desc&sort=week&pagesize=30&site="
+_SE = "https://api.stackexchange.com/2.3/questions?order=desc&sort=votes&pagesize=30"
 _DEV = "https://dev.to/api/articles?top=7&per_page=30&tag="
 RULE_HN = "hn.algolia.com/api (10,000 requests an hour per address, no key)"
 RULE_SE = "api.stackexchange.com/docs/throttle (300 requests a day per address without a key)"
@@ -192,6 +195,7 @@ RULE_ROBOTS = "the site's own robots.txt, checked on every run"
 def sources(now):
     two_days = int((now - timedelta(hours=48)).timestamp())
     week = int((now - timedelta(days=7)).timestamp())
+    se = lambda site, days: _SE + f"&site={site}&fromdate={int((now - timedelta(days=days)).timestamp())}"
     hn = lambda tag, points, since, hits: (_HN + f"tags={tag}&numericFilters=points%3E%3D{points}%2Ccreated_at_i%3E{since}"
                                            f"&hitsPerPage={hits}")
     table = [
@@ -206,23 +210,23 @@ def sources(now):
          "talk", "cyber", parse_lobsters, "json", "https://lobste.rs/t/security.json", 10, 10),
         ("lobsters_ai", "Lobsters", "Lobsters: newest threads tagged ai", "feed", RULE_ROBOTS,
          "talk", "ai", parse_lobsters, "json", "https://lobste.rs/t/ai.json", 10, 10),
-        ("se_security", "Stack Exchange", "Information Security Stack Exchange: questions of the week", "api", RULE_SE,
-         "ask", "cyber", parse_stackexchange, "json", _SE + "security", 10, 7),
-        ("se_ai", "Stack Exchange", "Artificial Intelligence Stack Exchange: questions of the week", "api", RULE_SE,
-         "ask", "ai", parse_stackexchange, "json", _SE + "ai", 5, 14),
-        ("se_genai", "Stack Exchange", "GenAI Stack Exchange: questions of the week", "api", RULE_SE,
-         "ask", "ai", parse_stackexchange, "json", _SE + "genai", 3, 21),
+        ("se_security", "Stack Exchange", "Information Security Stack Exchange: questions asked in the last 7 days, most voted first",
+         "api", RULE_SE, "ask", "cyber", parse_stackexchange, "json", se("security", 7), 10, 4),
+        ("se_ai", "Stack Exchange", "Artificial Intelligence Stack Exchange: questions asked in the last 14 days, most voted first",
+         "api", RULE_SE, "ask", "ai", parse_stackexchange, "json", se("ai", 14), 5, 7),
+        ("se_genai", "Stack Exchange", "GenAI Stack Exchange: questions asked in the last 30 days, most voted first",
+         "api", RULE_SE, "ask", "ai", parse_stackexchange, "json", se("genai", 30), 2, 21),
         ("devto_security", "DEV", "DEV: most liked articles tagged security, last 7 days", "api", RULE_DEV,
-         "talk", "cyber", parse_devto, "json", _DEV + "security", 10, 7),
+         "talk", "mixed", parse_devto, "json", _DEV + "security", 10, 7),
         ("devto_cybersecurity", "DEV", "DEV: most liked articles tagged cybersecurity, last 7 days", "api", RULE_DEV,
-         "talk", "cyber", parse_devto, "json", _DEV + "cybersecurity", 10, 7),
+         "talk", "mixed", parse_devto, "json", _DEV + "cybersecurity", 10, 7),
         ("devto_ai", "DEV", "DEV: most liked articles tagged ai, last 7 days", "api", RULE_DEV,
-         "talk", "ai", parse_devto, "json", _DEV + "ai", 10, 7),
+         "talk", "mixed", parse_devto, "json", _DEV + "ai", 10, 7),
         ("arxiv_aisec", "arXiv", "arXiv: newest security papers that are also filed under AI or machine learning",
          "api", RULE_ARXIV, "build", "aisec_only", parse_arxiv, "xml",
          "https://export.arxiv.org/api/query?search_query=cat:cs.CR+AND+%28cat:cs.AI+OR+cat:cs.LG+OR+cat:cs.CL%29"
-         "&sortBy=submittedDate&sortOrder=descending&max_results=40", 20, 6),
-        ("hf_papers", "Hugging Face", "Hugging Face: AI papers its users voted up today", "api", RULE_HF,
+         "&sortBy=submittedDate&sortOrder=descending&max_results=40", 20, 8),
+        ("hf_papers", "Hugging Face", "Hugging Face: AI papers on its newest daily lists, with its users' votes", "api", RULE_HF,
          "build", "ai", parse_hf_papers, "json", "https://huggingface.co/api/daily_papers?limit=50", 5, 5),
     ]
     keys = ("id", "platform", "name", "access", "rule", "kind", "subject", "parser", "ext", "url", "min_items",
@@ -234,7 +238,8 @@ def subject_for(title, feed_subject):
     """Which of the three subjects a title belongs to here. None means none of them."""
     if feed_subject == "aisec_only":
         return "aisec"
-    return core.subject_of(title, feed_subject)
+    # The site's own name holds the word "hacker", which is not a security story.
+    return core.subject_of(re.sub(r"(?i)\bhacker\s*news\b", " ", title), feed_subject)
 
 
 # ---------------------------------------------------------------- permission and reading
@@ -664,8 +669,8 @@ def selftest():
                                                   "quota_remaining": 12, "quota_max": 300}))
     check("Stack Exchange: HTML codes in a title are decoded", se[0]["title"] == 'Is "MFA" enough?')
     check("Stack Exchange: the quota left is passed on as a note", se_note.startswith("12 of 300"))
-    check("Stack Exchange: size and last activity date are read",
-          se[0]["size"] == "4 votes, 2 answers, 950 views" and se[0]["date"] == datetime(2099, 3, 9, 6, tzinfo=UTC))
+    check("Stack Exchange: size and the day it was asked are read",
+          se[0]["size"] == "4 votes, 2 answers, 950 views" and se[0]["date"] == datetime(2099, 3, 1, 6, tzinfo=UTC))
     try:
         parse_stackexchange(json.dumps({"error_id": 502, "error_name": "throttle_violation", "error_message": "too many requests"}))
         check("Stack Exchange: a refusal is reported as a failure", False)
@@ -693,6 +698,13 @@ def selftest():
     check("a mixed source drops a title about neither", subject_for("What is your favourite keyboard?", "mixed") is None)
     check("a security source moves an AI title to AI security", subject_for("Jailbreaking an LLM", "cyber") == "aisec")
     check("the arXiv search is AI security whatever the title says", subject_for("Robust training", "aisec_only") == "aisec")
+    check("the words Hacker News in a title do not make it a security story",
+          subject_for("Show HN: Hacker News Power Tools", "mixed") is None
+          and subject_for("Ask HN: Is there an open source Hacker News alternative?", "mixed") is None
+          and subject_for("Hacker News was hit by a phishing attack", "mixed") == "cyber")
+    check("a DEV article is kept only when its title is on subject, whatever tag its writer chose",
+          all(s["subject"] == "mixed" for s in sources(now) if s["platform"] == "DEV")
+          and subject_for("What if a zombie apocalypse started?", "mixed") is None)
 
     # robots.txt
     with tempfile.TemporaryDirectory() as tmp:
@@ -753,7 +765,7 @@ def selftest():
         check("full run: the table of sites counts each subject",
               "| Hacker News | 1 | 2 | 6 |" in text and "| arXiv | 0 | 0 | 25 |" in text)
         check("full run: Stack Exchange's quota shows in the source table", "290 of 300 requests left today" in text)
-        check("full run: no person's name or handle field is copied", "submitter" not in text and "@" not in text)
+        check("full run: no author field is copied", "submitter" not in text and "@" not in text)
         shown_first = stats["shown"]
         code2, text2, stats2, _ = run(tmp, "", now, fx, quiet=True)
         check("second run the same day shows the same items again", code2 == 0 and stats2["shown"] == shown_first and stats2["held_back"] == 0)
@@ -792,7 +804,7 @@ def selftest():
         check("the health line counts only the sources that are OK", "HEALTH: 8 of 13 switched-on sources OK." in text)
         code, text, _, _ = run(tmp, "", now + timedelta(days=1), fx, quiet=True)
         check("a source that fails two days running is an alarm",
-              code == 4 and "ATTENTION: Hugging Face: AI papers its users voted up today: could not be read 2 days running" in text)
+              code == 4 and "ATTENTION: Hugging Face: AI papers on its newest daily lists, with its users' votes: could not be read 2 days running" in text)
 
     with tempfile.TemporaryDirectory() as tmp:                    # nothing works
         fx = os.path.join(tmp, "fx")
