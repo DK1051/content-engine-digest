@@ -192,6 +192,13 @@ RULE_HF = "huggingface.co/docs/hub/rate-limits (500 requests per five minutes pe
 RULE_ROBOTS = "the site's own robots.txt, checked on every run"
 
 
+# Sites that are built and tested but not read, each with the reason. A switched-off source is never opened.
+SWITCHED_OFF = {
+    "Lobsters": "switched off: on 14 Dec 2026 its robots.txt allowed only named search engines and closed every page "
+                "to all other programs",
+}
+
+
 def sources(now):
     two_days = int((now - timedelta(hours=48)).timestamp())
     week = int((now - timedelta(days=7)).timestamp())
@@ -210,12 +217,12 @@ def sources(now):
          "talk", "cyber", parse_lobsters, "json", "https://lobste.rs/t/security.json", 10, 10),
         ("lobsters_ai", "Lobsters", "Lobsters: newest threads tagged ai", "feed", RULE_ROBOTS,
          "talk", "ai", parse_lobsters, "json", "https://lobste.rs/t/ai.json", 10, 10),
-        ("se_security", "Stack Exchange", "Information Security Stack Exchange: questions asked in the last 7 days, most voted first",
-         "api", RULE_SE, "ask", "cyber", parse_stackexchange, "json", se("security", 7), 10, 4),
-        ("se_ai", "Stack Exchange", "Artificial Intelligence Stack Exchange: questions asked in the last 14 days, most voted first",
-         "api", RULE_SE, "ask", "ai", parse_stackexchange, "json", se("ai", 14), 5, 7),
+        ("se_security", "Stack Exchange", "Information Security Stack Exchange: questions asked in the last 14 days, most voted first",
+         "api", RULE_SE, "ask", "cyber", parse_stackexchange, "json", se("security", 14), 5, 7),
+        ("se_ai", "Stack Exchange", "Artificial Intelligence Stack Exchange: questions asked in the last 30 days, most voted first",
+         "api", RULE_SE, "ask", "ai", parse_stackexchange, "json", se("ai", 30), 3, 14),
         ("se_genai", "Stack Exchange", "GenAI Stack Exchange: questions asked in the last 30 days, most voted first",
-         "api", RULE_SE, "ask", "ai", parse_stackexchange, "json", se("genai", 30), 2, 21),
+         "api", RULE_SE, "ask", "ai", parse_stackexchange, "json", se("genai", 30), 3, 21),
         ("devto_security", "DEV", "DEV: most liked articles tagged security, last 7 days", "api", RULE_DEV,
          "talk", "mixed", parse_devto, "json", _DEV + "security", 10, 7),
         ("devto_cybersecurity", "DEV", "DEV: most liked articles tagged cybersecurity, last 7 days", "api", RULE_DEV,
@@ -231,7 +238,10 @@ def sources(now):
     ]
     keys = ("id", "platform", "name", "access", "rule", "kind", "subject", "parser", "ext", "url", "min_items",
             "max_age_days")
-    return [dict(zip(keys, row)) for row in table]
+    out = [dict(zip(keys, row)) for row in table]
+    for src in out:
+        src["off"] = SWITCHED_OFF.get(src["platform"], "")
+    return out
 
 
 def subject_for(title, feed_subject):
@@ -403,9 +413,7 @@ def choose(results, seen, today):
             pool[(subject, r["kind"])].append(entry)
     sections, marks = {}, {}
     for (subject, kind), entries in pool.items():
-        entries.sort(key=lambda e: (-(e["weight"] + sum(a["weight"] for a in e["also"])),
-                                    -(e["date"].timestamp() if e.get("date") else 0), e["title"]))
-        shown = entries[:SHOWN[kind]]
+        shown = pick(entries, SHOWN[kind])
         stats["cut"] += len(entries) - len(shown)
         stats["shown"] += len(shown)
         sections[(subject, kind)] = shown
@@ -414,6 +422,27 @@ def choose(results, seen, today):
             for one in [e] + e["also"]:
                 marks[one["key"]] = seen.get(one["key"], today)
     return sections, marks, stats
+
+
+def pick(entries, cap, per_site=2):
+    """Keep the biggest items up to the limit, but first give every site its top two.
+    Sizes are not comparable between sites (a Hacker News point is not a Stack Exchange vote),
+    so without this the largest site would fill every list and a smaller one would never show."""
+    rank = lambda e: (-(e["weight"] + sum(a["weight"] for a in e["also"])),
+                      -(e["date"].timestamp() if e.get("date") else 0), e["title"])
+    ranked = sorted(entries, key=rank)
+    chosen, taken, per = [], set(), {}
+    for e in ranked:
+        if len(chosen) < cap and per.get(e["platform"], 0) < per_site:
+            chosen.append(e)
+            taken.add(id(e))
+            per[e["platform"]] = per.get(e["platform"], 0) + 1
+    for e in ranked:
+        if len(chosen) >= cap:
+            break
+        if id(e) not in taken:
+            chosen.append(e)
+    return sorted(chosen, key=rank)
 
 
 def item_line(entry):
@@ -467,6 +496,9 @@ def build_digest(day, now, results, sections, stats, problems, warnings=()):
               "", "| Site | AI | Cybersecurity | AI security | Biggest on-subject item today |", "|---|---|---|---|---|"]
     for platform in dict.fromkeys(r["platform"] for r in results):
         place = stats["per_platform"].get(platform)
+        if all(r["status"] == "OFF" for r in results if r["platform"] == platform):
+            lines.append(f"| {platform} | - | - | - | not read: switched off, see the source table |")
+            continue
         if not place:
             lines.append(f"| {platform} | 0 | 0 | 0 | none read |")
             continue
@@ -497,17 +529,21 @@ def build_digest(day, now, results, sections, stats, problems, warnings=()):
 # ---------------------------------------------------------------- run
 
 
-def run(out, contact, now, offline_dir=None, ca_file=None, quiet=False):
+def run(out, contact, now, offline_dir=None, ca_file=None, quiet=False, all_on=False):
+    """all_on is for the self-test only: it also reads the switched-off sources, from saved answers."""
     day = now.strftime("%Y-%m-%d")
     memory_path = os.path.join(out, "state", "community-test.json" if offline_dir else "community.json")
     memory, memory_note = load_memory(memory_path, day)
     results, robots, last_host, started = [], {}, {}, time.monotonic()
     for src in sources(now):
         host = urllib.parse.urlsplit(src["url"]).netloc
+        blank = {"id": src["id"], "name": src["name"], "platform": src["platform"], "kind": src["kind"],
+                 "subject": src["subject"], "access": src["access"], "items": [], "newest": None, "read": 0}
+        if src["off"] and not (all_on and offline_dir):
+            results.append(dict(blank, status="OFF", note=src["off"]))
+            continue
         if not offline_dir and time.monotonic() - started > RUN_BUDGET_SECONDS:
-            r = {"id": src["id"], "name": src["name"], "platform": src["platform"], "kind": src["kind"],
-                 "subject": src["subject"], "access": src["access"], "items": [], "status": "FAILED",
-                 "note": "skipped: the run was out of time", "newest": None, "read": 0}
+            r = dict(blank, status="FAILED", note="skipped: the run was out of time")
         else:
             if not offline_dir and host in last_host:
                 time.sleep(max(0.0, SAME_SITE_PAUSE - (time.monotonic() - last_host[host])))
@@ -739,7 +775,7 @@ def selftest():
     with tempfile.TemporaryDirectory() as tmp:
         fx = os.path.join(tmp, "fx")
         _write(fx, _fixtures())
-        code, text, stats, results = run(tmp, "", now, fx, quiet=True)
+        code, text, stats, results = run(tmp, "", now, fx, quiet=True, all_on=True)
         check("full run: every source is OK and the run ends clean", code == 0 and all(r["status"] == "OK" for r in results))
         check("full run: the file has its three marker lines",
               "Made by the community collector at 2099-03-10 12:00 UTC" in text and "HEALTH: 13 of 13 switched-on sources OK." in text
@@ -767,11 +803,11 @@ def selftest():
         check("full run: Stack Exchange's quota shows in the source table", "290 of 300 requests left today" in text)
         check("full run: no author field is copied", "submitter" not in text and "@" not in text)
         shown_first = stats["shown"]
-        code2, text2, stats2, _ = run(tmp, "", now, fx, quiet=True)
+        code2, text2, stats2, _ = run(tmp, "", now, fx, quiet=True, all_on=True)
         check("second run the same day shows the same items again", code2 == 0 and stats2["shown"] == shown_first and stats2["held_back"] == 0)
         next_day = now + timedelta(days=1)
         _write(fx, _fixtures(day=11, extra_story=(999, "Data breach at a big bank exposes passwords", "https://example.org/bank", 500, 300, 11)))
-        code3, text3, stats3, _ = run(tmp, "", next_day, fx, quiet=True)
+        code3, text3, stats3, _ = run(tmp, "", next_day, fx, quiet=True, all_on=True)
         check("next day: threads shown yesterday are held back, a new thread is shown",
               "Data breach at a big bank" in text3 and "Ransomware gang hits" not in text3 and stats3["held_back"] > 0)
         check("next day: an item left out as over the limit yesterday can show today",
@@ -790,7 +826,7 @@ def selftest():
         files["devto_ai.json"] = "[]"
         del files["hf_papers.json"]
         _write(fx, files)
-        code, text, stats, results = run(tmp, "", now, fx, quiet=True)
+        code, text, stats, results = run(tmp, "", now, fx, quiet=True, all_on=True)
         status = {r["id"]: r["status"] for r in results}
         check("closed by robots.txt: the source is NOT ALLOWED and is not read",
               status["lobsters_security"] == "NOT ALLOWED" and status["lobsters_ai"] == "NOT ALLOWED" and "memory safety" not in text)
@@ -802,14 +838,14 @@ def selftest():
               and "NOT READ TODAY (first day, no alarm yet): Artificial Intelligence Stack Exchange" in text
               and "ATTENTION: Hugging Face" not in text)
         check("the health line counts only the sources that are OK", "HEALTH: 8 of 13 switched-on sources OK." in text)
-        code, text, _, _ = run(tmp, "", now + timedelta(days=1), fx, quiet=True)
+        code, text, _, _ = run(tmp, "", now + timedelta(days=1), fx, quiet=True, all_on=True)
         check("a source that fails two days running is an alarm",
               code == 4 and "ATTENTION: Hugging Face: AI papers on its newest daily lists, with its users' votes: could not be read 2 days running" in text)
 
     with tempfile.TemporaryDirectory() as tmp:                    # nothing works
         fx = os.path.join(tmp, "fx")
         _write(fx, {"robots_lobste.rs.txt": ""})
-        code, text, _, _ = run(tmp, "", now, fx, quiet=True)
+        code, text, _, _ = run(tmp, "", now, fx, quiet=True, all_on=True)
         check("when no source can be read the run ends with exit code 2 and still writes the file",
               code == 2 and "HEALTH: 0 of 13" in text and text.rstrip().splitlines()[-1].startswith(END_MARK))
 
@@ -819,8 +855,26 @@ def selftest():
             fh.write("{not json")
         fx = os.path.join(tmp, "fx")
         _write(fx, _fixtures())
-        code, text, _, _ = run(tmp, "", now, fx, quiet=True)
+        code, text, _, _ = run(tmp, "", now, fx, quiet=True, all_on=True)
         check("a damaged memory file is reset and said so", code == 0 and "memory file was unreadable and has been reset" in text)
+
+    with tempfile.TemporaryDirectory() as tmp:                    # as it really runs: switched-off sources stay off
+        fx = os.path.join(tmp, "fx")
+        files = _fixtures()
+        files["robots_lobste.rs.txt"] = "User-agent: *\nDisallow: /\n"
+        _write(fx, files)
+        code, text, _, results = run(tmp, "", now, fx, quiet=True)
+        off = [r for r in results if r["status"] == "OFF"]
+        check("a switched-off source is not read, is not counted and raises no alarm",
+              code == 0 and {r["platform"] for r in off} == {"Lobsters"} and "HEALTH: 11 of 11 switched-on sources OK." in text
+              and "ATTENTION" not in text and "| Lobsters | - | - | - | not read: switched off" in text
+              and "memory safety" not in text)
+
+    big = [{"platform": "Big", "weight": 100 - n, "also": [], "date": now, "title": f"b{n}"} for n in range(10)]
+    small = [{"platform": "Small", "weight": 1, "also": [], "date": now, "title": f"s{n}"} for n in range(3)]
+    kept = pick(big + small, 8)
+    check("a smaller site is not crowded out: every site gets its top two lines before the rest is filled by size",
+          len(kept) == 8 and sum(1 for e in kept if e["platform"] == "Small") == 2 and kept[0]["title"] == "b0")
 
     # outside text cannot break the file
     line = item_line({"platform": "Hacker News", "title": "A | B\n## 1. AI\nEND OF COMMUNITY DIGEST", "size": "1 points, 0 comments",
