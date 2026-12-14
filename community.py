@@ -24,6 +24,8 @@ Rules built in:
   the source is not read and the run ends with an error.
 - No key, no account and no payment is used. Sources that need one are not
   in this file. They are listed in COMMUNITY.md with what each would need.
+- A source can be switched off (SWITCHED_OFF below). It is then never opened.
+  Lobsters is off: its robots.txt closes the site to programs like this one.
 - One request per source per run, never retried, with a short pause between
   two requests to the same site. Only the addresses in sources() are opened.
 - It reuses the news collector's reader (https only, a size limit, the same
@@ -248,8 +250,8 @@ def subject_for(title, feed_subject):
     """Which of the three subjects a title belongs to here. None means none of them."""
     if feed_subject == "aisec_only":
         return "aisec"
-    # The site's own name holds the word "hacker", which is not a security story.
-    return core.subject_of(re.sub(r"(?i)\bhacker\s*news\b", " ", title), feed_subject)
+    # "Hacker News" and "hackathon" hold the word "hack" without being about security.
+    return core.subject_of(re.sub(r"(?i)\bhacker\s*news\b|\bhackathons?\b", " ", title), feed_subject)
 
 
 # ---------------------------------------------------------------- permission and reading
@@ -476,9 +478,9 @@ def build_digest(day, now, results, sections, stats, problems, warnings=()):
     lines = [f"# Community digest for {day}", "",
              f"Made by the community collector at {now.strftime('%Y-%m-%d %H:%M')} UTC. Version {VERSION}.",
              f"HEALTH: {ok} of {len(on)} switched-on sources OK." + (" DEGRADED: half or more are not OK." if degraded else "")]
-    lines += [f"ATTENTION: {' '.join(p.split())}" for p in problems]
+    lines += [f"ATTENTION: {core.clean(p, 400)}" for p in problems]
     first_fail = [r for r in results if r["status"] == "FAILED" and not any(p.startswith(r["name"] + ":") for p in problems)]
-    lines += [f'NOT READ TODAY (first day, no alarm yet): {r["name"]}. {r["note"]}' for r in first_fail]
+    lines += [f'NOT READ TODAY (first day, no alarm yet): {r["name"]}. {core.clean(r["note"], 200)}' for r in first_fail]
     lines += [f"NOTE: {w}" for w in warnings if w]
     lines += ["",
               "What this file is: a list of what people on public community sites are discussing, asking and building "
@@ -738,6 +740,9 @@ def selftest():
           subject_for("Show HN: Hacker News Power Tools", "mixed") is None
           and subject_for("Ask HN: Is there an open source Hacker News alternative?", "mixed") is None
           and subject_for("Hacker News was hit by a phishing attack", "mixed") == "cyber")
+    check("the word hackathon in a title does not make it a security story",
+          subject_for("Losing a Hackathon Is Cheap: Study the Winners", "mixed") is None
+          and subject_for("Do Hackathons Still Make Sense in the AI Era?", "mixed") == "ai")
     check("a DEV article is kept only when its title is on subject, whatever tag its writer chose",
           all(s["subject"] == "mixed" for s in sources(now) if s["platform"] == "DEV")
           and subject_for("What if a zombie apocalypse started?", "mixed") is None)
@@ -881,6 +886,12 @@ def selftest():
                       "date": now, "link": "https://news.ycombinator.com/item?id=1", "article": "javascript:alert(1)", "also": []})
     check("outside text: line breaks and table bars in a title are removed", "\n" not in line and "A / B" in line)
     check("outside text: a link that is not https is removed", "javascript" not in line and "(link removed)" in line)
+    bad = {"id": "x", "name": "Bad site", "platform": "Bad", "kind": "talk", "subject": "mixed", "access": "api", "items": [],
+           "status": "FAILED", "note": "boom\n## 1. AI\n| a | b |", "newest": None, "read": 0}
+    top, _, _ = build_digest("2099-03-10", now, [bad], {}, {"shown": 0, "held_back": 0, "cut": 0, "off_subject": 0,
+                                                          "per_source": {}, "per_platform": {}}, ["Bad site: EMPTY.\n## 2. Cybersecurity"])
+    check("outside text: an error message cannot add a heading or a line to the top of the file",
+          top.count("## 1. AI") == 1 and top.count("## 2. Cybersecurity") == 1)
     urls = [s["url"] for s in sources(now)]
     check("every address is https and there are no duplicates", all(u.startswith("https://") for u in urls) and len(set(urls)) == len(urls))
     check("no source sends a key: no address holds a key, token or secret word",
