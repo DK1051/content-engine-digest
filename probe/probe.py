@@ -71,6 +71,18 @@ C = [
  ("lakera", "aisec", "rss", "https://www.lakera.ai/blog/rss.xml"),
  ("hn_pi", "aisec", "hn", "https://hn.algolia.com/api/v1/search_by_date?query=%22prompt%20injection%22&tags=story&hitsPerPage=30"),
  ("hn_aisec", "aisec", "hn", "https://hn.algolia.com/api/v1/search_by_date?query=AI%20security&tags=story&hitsPerPage=30"),
+ ("hn_pi_pts", "aisec", "hn", "https://hn.algolia.com/api/v1/search_by_date?query=%22prompt%20injection%22&tags=story&numericFilters=points%3E%3D20&hitsPerPage=30"),
+ ("hn_aisec_pts", "aisec", "hn", "https://hn.algolia.com/api/v1/search_by_date?query=AI%20security&tags=story&numericFilters=points%3E%3D50&hitsPerPage=30"),
+ ("google_ai_direct", "ai", "rss", "https://blog.google/innovation-and-ai/technology/ai/rss/"),
+ ("yonhap_en", "mixed", "rss", "https://en.yna.co.kr/RSS/news.xml"),
+ ("koreaherald", "mixed", "rss", "https://www.koreaherald.com/rss/newsAll"),
+ ("koreatimes_tech", "mixed", "rss", "https://www.koreatimes.co.kr/www/rss/tech.xml"),
+ ("microsoft_blog", "mixed", "rss", "https://blogs.microsoft.com/feed/"),
+ ("meta_ai", "ai", "rss", "https://ai.meta.com/blog/rss/"),
+ ("jackclark", "ai", "rss", "https://jack-clark.net/feed/"),
+ ("oneusefulthing", "ai", "rss", "https://www.oneusefulthing.org/feed"),
+ ("platformer", "mixed", "rss", "https://www.platformer.news/rss/"),
+ ("ieee_ai", "ai", "rss", "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss"),
 ]
 
 def pd(t):
@@ -90,16 +102,19 @@ def rss(text):
     A = "{http://www.w3.org/2005/Atom}"; DC = "{http://purl.org/dc/elements/1.1/}"
     out = []
     for it in root.iter("item"):
-        out.append((pd(it.findtext("pubDate") or it.findtext(DC + "date")), (it.findtext("title") or "").strip(), len(it.findtext("description") or "")))
+        out.append((pd(it.findtext("pubDate") or it.findtext(DC + "date")), (it.findtext("title") or "").strip(), len(it.findtext("description") or ""), (it.findtext("link") or "").strip(), (it.findtext("description") or "")[:600]))
     for it in root.iter(A + "entry"):
-        out.append((pd(it.findtext(A + "published") or it.findtext(A + "updated")), (it.findtext(A + "title") or "").strip(), len(it.findtext(A + "summary") or it.findtext(A + "content") or "")))
+        links = it.findall(A + "link")
+        href = next((ln.get("href", "") for ln in links if ln.get("rel") in (None, "alternate")), links[0].get("href", "") if links else "")
+        out.append((pd(it.findtext(A + "published") or it.findtext(A + "updated")), (it.findtext(A + "title") or "").strip(), len(it.findtext(A + "summary") or it.findtext(A + "content") or ""), href, (it.findtext(A + "summary") or it.findtext(A + "content") or "")[:600]))
     return out
 
 def hn(text):
-    return [(datetime.fromtimestamp(h["created_at_i"], timezone.utc), f'{h.get("title","")} [{h.get("points")} pts]', 0) for h in json.loads(text)["hits"]]
+    return [(datetime.fromtimestamp(h["created_at_i"], timezone.utc), f'{h.get("title","")} [{h.get("points")} pts]', 0, h.get("url") or "", f'points={h.get("points")} comments={h.get("num_comments")} id={h.get("objectID")}') for h in json.loads(text)["hits"]]
 
 now = datetime.now(timezone.utc)
 res = []
+ALL = {}
 for cid, subj, kind, url in C:
     r = {"id": cid, "subject": subj, "url": url}
     t0 = time.time()
@@ -122,6 +137,9 @@ for cid, subj, kind, url in C:
             r["last7d"] = sum(1 for i in dated if (now - i[0]).total_seconds() < 7 * 86400)
             r["sample"] = [i[1][:110] for i in dated[:3]]
         r["ok"] = bool(items)
+        cutoff = 8 * 86400
+        ALL[cid] = [{"d": i[0].astimezone(timezone.utc).isoformat() if i[0] else None, "t": i[1][:300], "l": i[3][:500], "s": i[4]}
+                    for i in items if not i[0] or (now - i[0]).total_seconds() < cutoff][:120]
     except urllib.error.HTTPError as e:
         r["ok"] = False; r["error"] = f"HTTP {e.code}"
     except Exception as e:
@@ -131,4 +149,5 @@ for cid, subj, kind, url in C:
     print(json.dumps(r, ensure_ascii=False), flush=True)
 out = sys.argv[1] if len(sys.argv) > 1 else "probe-results.json"
 json.dump({"ran_at": now.strftime("%Y-%m-%d %H:%M UTC"), "results": res}, open(out, "w"), indent=1, ensure_ascii=False)
+json.dump(ALL, open(out.replace("probe-results", "probe-items"), "w"), ensure_ascii=False)
 print("OK:", sum(1 for r in res if r["ok"]), "of", len(res))
