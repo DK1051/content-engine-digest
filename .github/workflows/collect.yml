@@ -31,8 +31,17 @@ jobs:
         id: collect
         env:
           COLLECTOR_CONTACT: ${{ vars.COLLECTOR_CONTACT }}
+          # The X searches stay OFF unless this secret exists AND the repository is private.
+          # The key is typed once into Settings > Secrets and variables > Actions. It is never written in a file.
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           set +e
+          # Ask GitHub whether this repository is private. Any other answer, or no answer, keeps X off.
+          visibility="$(gh api "repos/$GITHUB_REPOSITORY" --jq .visibility 2>/dev/null)"
+          if [ "$visibility" = "private" ]; then export X_OUTPUT_IS_PRIVATE=yes; else export X_OUTPUT_IS_PRIVATE=no; fi
+          echo "Repository visibility: ${visibility:-unknown}"
+          unset GH_TOKEN
           python3 collect.py --out .
           echo "code=$?" >> "$GITHUB_OUTPUT"
 
