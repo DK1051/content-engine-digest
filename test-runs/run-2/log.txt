@@ -1,0 +1,47 @@
+OK       Flaws under active attack (CISA): 1826 items. 
+OK       Breach list (Have I Been Pwned): 1062 items. 
+FAILED   California breach filings: 0 items. RuntimeError: could not connect: The read operation timed out
+OK       UK cyber agency notices (NCSC): 20 items. 
+OK       FBI public alerts (IC3): 5 items. 
+OK       US FTC press releases: 10 items. 
+OFF      Company filings that mention a cyber incident (SEC, experimental): 0 items. set a contact to switch this on
+OK       OpenAI news (AI): 1459 items. 
+OK       Google DeepMind blog (AI): 100 items. 
+OK       Google AI blog (AI): 20 items. 
+OK       TechCrunch (AI): 20 items. 
+OK       The Decoder (AI): 10 items. 
+OK       MIT Technology Review (AI): 10 items. 
+OK       Ars Technica (AI): 20 items. 
+OK       The Verge (AI): 10 items. 
+OK       WIRED (AI): 10 items. 
+OK       IEEE Spectrum (AI): 30 items. 
+OK       Import AI newsletter (Jack Clark) (AI): 10 items. 
+OK       Simon Willison's blog (AI and security items only): 30 items. 
+OK       Techmeme (AI and security items only): 15 items. 
+OK       Hacker News front page, 100 points or more (AI and security items only): 18 items. 
+OK       404 Media (AI and security items only): 15 items. 
+OK       NIST news (AI and security items only): 40 items. 
+OK       BleepingComputer (security): 15 items. 
+OK       The Hacker News (security): 50 items. 
+OK       The Record (security): 5 items. 
+OK       SecurityWeek (security): 10 items. 
+OK       Krebs on Security (security): 10 items. 
+OK       Dark Reading (security): 50 items. 
+OK       Malwarebytes Labs (security): 20 items. 
+OK       The Register (security): 50 items. 
+OK       Ars Technica (security): 20 items. 
+OK       TechCrunch (security): 20 items. 
+OK       WIRED (security): 20 items. 
+OK       CyberScoop (security): 10 items. 
+OK       Schneier on Security (security): 10 items. 
+OK       Microsoft Security blog (security): 10 items. 
+OK       Trail of Bits blog (security): 20 items. 
+OK       OWASP GenAI Security Project (AI security): 10 items. 
+OK       Embrace The Red (AI security): 233 items. 
+OK       Hacker News: prompt injection, 20 points or more (AI security): 30 items. 
+OK       Hacker News: AI security, 50 points or more (AI security): 30 items. 
+OFF      X posts, search 1 of 3: AI (posts by anyone, not checked): 0 items. switched off until the X key is saved as the secret X_BEARER_TOKEN
+OFF      X posts, search 2 of 3: cybersecurity (posts by anyone, not checked): 0 items. switched off until the X key is saved as the secret X_BEARER_TOKEN
+OFF      X posts, search 3 of 3: AI security (posts by anyone, not checked): 0 items. switched off until the X key is saved as the secret X_BEARER_TOKEN
+Wrote digest/2026-12-14.md. 40 sources OK. 0 items shown, 191 not repeated.
+exit code 0
