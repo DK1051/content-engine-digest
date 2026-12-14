@@ -1,0 +1,28 @@
+name: Probe candidate sources (test branch only)
+
+# A one-off test. It runs only when this test branch is pushed, never on a schedule and never on main.
+# It asks each candidate feed once, under the collector's own name, and saves what came back.
+on:
+  push:
+    branches: [source-probe]
+    paths: ["probe/probe.py", ".github/workflows/probe.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - name: Ask each candidate feed once
+        run: python3 probe/probe.py probe/probe-results.json
+      - name: Save the results on this test branch
+        if: always()
+        run: |
+          git config user.name "collector"
+          git config user.email "collector@users.noreply.github.com"
+          git add probe/probe-results.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Probe results $(date -u +%FT%H:%MZ)"
+          git push origin "HEAD:${{ github.ref_name }}"
