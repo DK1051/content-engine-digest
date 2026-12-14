@@ -829,10 +829,10 @@ AI_EXACT = re.compile(r"\bAI\b|\bA\.I\.|\bAGI\b|\bLLMs?\b|\bGPT\b|GPT-\d|\bMCP\b
 AI_ANY_CASE = re.compile(
     r"artificial intelligence|machine learning|language models?|chatbots?\b|chatgpt|openai|anthropic|\bclaude\b|\bgemini\b|"
     r"deepmind|copilot|generative|deepfake|\bagentic\b|\bllama\b|\bgrok\b|hugging face|nvidia|prompt injection|"
-    r"superintelligence|\bxai\b|deepseek|\bqwen\b|mistral ai|perplexity|\bsonnet\b|data cent(er|re)s?\b|"
+    r"superintelligence|\bxai\b|deepseek|\bqwen\b|mistral ai|perplexity|\bsonnet\b|"
     r"\bai[- ](generated|powered|slop)", re.I)
 SECURITY = re.compile(
-    r"\bhack|breach|ransomware|malware|phishing|vulnerab|\bexploit(s|ed|ing|able)?\b|"
+    r"\bhack|breach|ransomware|malware|malicious|phishing|vulnerab|\bexploit(s|ed|ing|able)?\b|"
     r"(mass|active|under|wild) exploitation|zero[- ]day|\bcyber|\bCVE-\d|spyware|botnet|\bleak|"
     r"stolen|backdoor|prompt injection|jailbreak|infosec|ddos|\bscam|\bfraud|passwords?\b|passkey|encrypt|espionage|"
     r"\bspy(ing)?\b|surveillance|trojan|credential|data theft|extortion|dark web|\b2FA\b|\bMFA\b|sim swap|"
