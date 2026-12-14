@@ -1,44 +1,330 @@
 {
+ "404media": {
+  "count": 15,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "0054f35434bb58cc",
+  "unchanged_days": 0
+ },
+ "ars_ai": {
+  "count": 20,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "f443480ec2a94f8c",
+  "unchanged_days": 0
+ },
+ "ars_sec": {
+  "count": 20,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "61b5993114fb877e",
+  "unchanged_days": 0
+ },
+ "bleeping": {
+  "count": 15,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "fe0dc5b0a11289b3",
+  "unchanged_days": 0
+ },
  "ca_breach": {
   "count": 5502,
   "drop_days": 0,
+  "fail_days": 0,
   "last_ok": "2026-12-14",
   "mark": "993869cb3ea3e9e3",
   "unchanged_days": 2
  },
+ "cyberscoop": {
+  "count": 10,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "dd7006cf13449f93",
+  "unchanged_days": 0
+ },
+ "darkreading": {
+  "count": 50,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "f7997fb8a9357451",
+  "unchanged_days": 0
+ },
+ "deepmind": {
+  "count": 100,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "2f36bd9108d3b93b",
+  "unchanged_days": 0
+ },
+ "embracethered": {
+  "count": 233,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "c3fc6738a3333fcc",
+  "unchanged_days": 0
+ },
  "ftc": {
   "count": 10,
   "drop_days": 0,
+  "fail_days": 0,
   "last_ok": "2026-12-14",
   "mark": "b92a4b2186d934a2",
   "unchanged_days": 3
  },
+ "google_ai": {
+  "count": 20,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "ea6a2685a80d5070",
+  "unchanged_days": 0
+ },
  "hibp": {
   "count": 1062,
   "drop_days": 0,
+  "fail_days": 0,
   "last_ok": "2026-12-14",
   "mark": "f013a2fe6065c1b4",
   "unchanged_days": 1
  },
+ "hn_aisec": {
+  "count": 30,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "ce1d0283447d1bea",
+  "unchanged_days": 0
+ },
+ "hn_front": {
+  "count": 18,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "e625a5b3598bf92b",
+  "unchanged_days": 0
+ },
+ "hn_pi": {
+  "count": 30,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "e0b839e508b6060f",
+  "unchanged_days": 0
+ },
  "ic3": {
   "count": 5,
   "drop_days": 0,
+  "fail_days": 0,
   "last_ok": "2026-12-14",
   "mark": "ea099f9528e56e78",
   "unchanged_days": 6
  },
+ "ieee_ai": {
+  "count": 30,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "77e400e3f26ee03f",
+  "unchanged_days": 0
+ },
+ "import_ai": {
+  "count": 10,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "493b737d330348f4",
+  "unchanged_days": 0
+ },
  "kev": {
   "count": 1826,
   "drop_days": 0,
+  "fail_days": 0,
   "last_ok": "2026-12-14",
   "mark": "9adc0e28ef164117",
   "unchanged_days": 2
  },
+ "krebs": {
+  "count": 10,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "890ebeb1bd0123eb",
+  "unchanged_days": 0
+ },
+ "malwarebytes": {
+  "count": 20,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "9b6182d2b947df86",
+  "unchanged_days": 0
+ },
+ "mit_tr_ai": {
+  "count": 10,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "52a5a01d7ff4e4c1",
+  "unchanged_days": 0
+ },
+ "ms_sec": {
+  "count": 10,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "c5f1c8c8faba82d7",
+  "unchanged_days": 0
+ },
  "ncsc": {
   "count": 20,
   "drop_days": 0,
+  "fail_days": 0,
   "last_ok": "2026-12-14",
   "mark": "ded0b386b9a2d3e8",
   "unchanged_days": 4
+ },
+ "nist": {
+  "count": 40,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "6833219c69e8d2a0",
+  "unchanged_days": 0
+ },
+ "openai": {
+  "count": 1459,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "0b2a12219aa763be",
+  "unchanged_days": 0
+ },
+ "owasp_genai": {
+  "count": 10,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "7f035dc948b05e8a",
+  "unchanged_days": 0
+ },
+ "register_sec": {
+  "count": 50,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "73b26855a8192d14",
+  "unchanged_days": 0
+ },
+ "schneier": {
+  "count": 10,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "834090222897476c",
+  "unchanged_days": 0
+ },
+ "securityweek": {
+  "count": 10,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "8d14e894d2190040",
+  "unchanged_days": 0
+ },
+ "simonw": {
+  "count": 30,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "958542d11027ada0",
+  "unchanged_days": 0
+ },
+ "techcrunch_ai": {
+  "count": 20,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "96ed943c17661ac9",
+  "unchanged_days": 0
+ },
+ "techcrunch_sec": {
+  "count": 20,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "c164d8fd2939974d",
+  "unchanged_days": 0
+ },
+ "techmeme": {
+  "count": 15,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "4badf9a8a54cdfdb",
+  "unchanged_days": 0
+ },
+ "the_decoder": {
+  "count": 10,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "7ca89f2ea20cce80",
+  "unchanged_days": 0
+ },
+ "thehackernews": {
+  "count": 50,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "52d5a6b1a0838d11",
+  "unchanged_days": 0
+ },
+ "therecord": {
+  "count": 5,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "af8c776e22276762",
+  "unchanged_days": 0
+ },
+ "trailofbits": {
+  "count": 20,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "2ab2d37de6529162",
+  "unchanged_days": 0
+ },
+ "verge_ai": {
+  "count": 10,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "e7b6f250f3c3ce20",
+  "unchanged_days": 0
+ },
+ "wired_ai": {
+  "count": 10,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "9d2f513d65062d09",
+  "unchanged_days": 0
+ },
+ "wired_sec": {
+  "count": 20,
+  "drop_days": 0,
+  "fail_days": 0,
+  "last_ok": "2026-12-14",
+  "mark": "241845ae6a9ba68d",
+  "unchanged_days": 0
  }
 }
