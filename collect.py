@@ -425,7 +425,7 @@ NEWS_SOURCES = [
     ("ms_sec", "Microsoft Security blog", "cyber", "own", parse_rss, 3, 21,
      "https://www.microsoft.com/en-us/security/blog/feed/"),
     ("trailofbits", "Trail of Bits blog", "cyber", "own", parse_rss, 5, 45, "https://blog.trailofbits.com/index.xml"),
-    ("owasp_genai", "OWASP GenAI Security Project", "aisec", "own", parse_rss, 3, 30, "https://genai.owasp.org/feed/"),
+    ("owasp_genai", "OWASP GenAI Security Project", "aisec", "own", parse_rss, 3, 120, "https://genai.owasp.org/feed/"),
     ("embracethered", "Embrace The Red", "aisec", "own", parse_rss, 10, 120, "https://embracethered.com/blog/index.xml"),
     ("hn_pi", "Hacker News: prompt injection, 20 points or more", "aisec", "signal", parse_hn, 5, 45,
      _HN + "search_by_date?query=%22prompt%20injection%22&tags=story&numericFilters=points%3E%3D20&hitsPerPage=30"),
