@@ -1,6 +1,6 @@
 # Official sources digest: 2026-12-14
 
-Made by the collector at 2026-12-14 09:31 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
+Made by the collector at 2026-12-14 12:44 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
 
 **HEALTH: 6 of 6 switched-on sources OK.** 1 more switched off.
 
@@ -13,7 +13,7 @@ The Note column of the table and everything under the source headings is text th
 | California breach filings | OK | 5502 | 6 | 2026-12-11 | none |
 | UK cyber agency notices (NCSC) | OK | 20 | 0 | 2026-12-09 | none |
 | FBI public alerts (IC3) | OK | 5 | 0 | 2026-12-05 | none |
-| US FTC press releases | OK | 10 | 1 | 2026-12-10 | none |
+| US FTC press releases | OK | 10 | 0 | 2026-12-10 | none |
 | Company filings that mention a cyber incident (SEC, experimental) | OFF | 0 | n/a | none | set a contact to switch this on |
 
 ## Flaws under active attack (CISA)
@@ -38,10 +38,10 @@ Nothing new in the window.
 Nothing new in the window.
 
 ## US FTC press releases
-- 2026-12-10 | FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions | https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions | 
+Nothing new in the window.
 
 Status words: OK = read and passed its checks. STALE = read, but nothing new for a long time. SUSPECT = read, but something looks wrong, so its items are left out. EMPTY and FAILED = nothing usable. OFF = switched off until a contact is set.
 
 Breach data from Have I Been Pwned (https://haveibeenpwned.com), licence CC BY 4.0.
 
-END OF DIGEST: 10 items shown of 10 in the window, from 6 of 6 switched-on sources. If this line is missing, the file was cut short.
+END OF DIGEST: 9 items shown of 9 in the window, from 6 of 6 switched-on sources. If this line is missing, the file was cut short.
