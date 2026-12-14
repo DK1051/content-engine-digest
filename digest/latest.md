@@ -1,9 +1,8 @@
 # Daily research digest: 2026-12-14
 
-Made by the collector at 2026-12-14 13:41 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
+Made by the collector at 2026-12-14 13:42 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
 
-**HEALTH: 40 of 41 switched-on sources OK.** 4 more switched off.
-ATTENTION, a source needs a look: OWASP GenAI Security Project (AI security) has only old items (newest item is 67 days old).
+**HEALTH: 41 of 41 switched-on sources OK.** 4 more switched off.
 
 Each item appears in one day's digest only. What an earlier digest showed is left out here and counted.
 
@@ -87,7 +86,7 @@ Nothing new in the window.
 | Schneier on Security (security) | OK | 10 | 3 | 2026-12-14 | none |
 | Microsoft Security blog (security) | OK | 10 | 4 | 2026-12-12 | none |
 | Trail of Bits blog (security) | OK | 20 | 0 | 2026-12-10 | none |
-| OWASP GenAI Security Project (AI security) | STALE | 10 | 0 | 2026-10-08 | newest item is 67 days old |
+| OWASP GenAI Security Project (AI security) | OK | 10 | 0 | 2026-10-08 | none |
 | Embrace The Red (AI security) | OK | 233 | 0 | 2026-10-13 | none |
 | Hacker News: prompt injection, 20 points or more (AI security) | OK | 30 | 1 | 2026-12-10 | none |
 | Hacker News: AI security, 50 points or more (AI security) | OK | 30 | 2 | 2026-12-13 | none |
