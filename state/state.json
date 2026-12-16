@@ -218,10 +218,10 @@
  "register_sec": {
   "count": 50,
   "drop_days": 0,
-  "fail_days": 1,
+  "fail_days": 0,
   "fail_seen": "2026-12-16",
-  "last_ok": "2026-12-15",
-  "mark": "17d5735645542394",
+  "last_ok": "2026-12-16",
+  "mark": "0ecfbd3b9133d75b",
   "unchanged_days": 0
  },
  "schneier": {
@@ -237,7 +237,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-16",
-  "mark": "5f2150ca245704f0",
+  "mark": "015c22aa26bc2031",
   "unchanged_days": 0
  },
  "simonw": {
