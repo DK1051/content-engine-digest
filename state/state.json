@@ -76,7 +76,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-18",
-  "mark": "80d36374cc1d124d",
+  "mark": "3f512c3ffc7dfdf8",
   "unchanged_days": 0
  },
  "google_ai": {
@@ -221,7 +221,7 @@
   "fail_days": 0,
   "fail_seen": "2026-12-16",
   "last_ok": "2026-12-18",
-  "mark": "81a568577ad71a0a",
+  "mark": "aba5f0f52354d50b",
   "unchanged_days": 0
  },
  "schneier": {
@@ -309,7 +309,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-18",
-  "mark": "4a9f1f7c4813800e",
+  "mark": "bfc263320a73aa17",
   "unchanged_days": 0
  },
  "wired_ai": {
