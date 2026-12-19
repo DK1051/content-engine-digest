@@ -4,7 +4,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "839394581439bb57",
+  "mark": "c6835487998e9dd9",
   "unchanged_days": 0
  },
  "ars_ai": {
@@ -28,7 +28,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "5b58f5908ac980f3",
+  "mark": "174a9ace2ce29f3a",
   "unchanged_days": 0
  },
  "ca_breach": {
@@ -76,7 +76,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "86c971f8c4edcd05",
+  "mark": "80d36374cc1d124d",
   "unchanged_days": 0
  },
  "google_ai": {
@@ -100,15 +100,15 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "2ba6da5205907d39",
+  "mark": "9cf150407374fcb8",
   "unchanged_days": 1
  },
  "hn_front": {
-  "count": 21,
+  "count": 15,
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "9869891e0e36c933",
+  "mark": "c2d1975897ffb072",
   "unchanged_days": 0
  },
  "hn_pi": {
@@ -132,7 +132,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "77a003c80faf9e38",
+  "mark": "508065555ef81aa4",
   "unchanged_days": 1
  },
  "import_ai": {
@@ -221,7 +221,7 @@
   "fail_days": 0,
   "fail_seen": "2026-12-16",
   "last_ok": "2026-12-19",
-  "mark": "87e4b6466cefe744",
+  "mark": "9265a99a17991910",
   "unchanged_days": 0
  },
  "schneier": {
@@ -237,7 +237,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "f3297af56fd70d18",
+  "mark": "3ffc1650ae69a917",
   "unchanged_days": 0
  },
  "simonw": {
@@ -245,7 +245,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "cf6f46ebd31107e2",
+  "mark": "3a0f22bf03d315ae",
   "unchanged_days": 0
  },
  "techcrunch_ai": {
@@ -253,7 +253,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "3c3a34a963202451",
+  "mark": "29524b5f1ba4e7f7",
   "unchanged_days": 0
  },
  "techcrunch_sec": {
@@ -261,7 +261,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "a418fd1d62224d7b",
+  "mark": "16803de5981c7ef2",
   "unchanged_days": 0
  },
  "techmeme": {
@@ -269,7 +269,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "94f6aa92b7328d7a",
+  "mark": "891bdb7ea9740f3b",
   "unchanged_days": 0
  },
  "the_decoder": {
@@ -277,7 +277,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "652c09471eccca5e",
+  "mark": "d0d90e73edd6f173",
   "unchanged_days": 0
  },
  "thehackernews": {
@@ -285,7 +285,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "60c09ae51d115930",
+  "mark": "d3692104991d1c3d",
   "unchanged_days": 0
  },
  "therecord": {
@@ -309,7 +309,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "5eee7c48974fd730",
+  "mark": "ff99d077a6b5effe",
   "unchanged_days": 0
  },
  "wired_ai": {
@@ -317,7 +317,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "7a0ea54987f97fb1",
+  "mark": "1d31830f9e0dac1c",
   "unchanged_days": 0
  },
  "wired_sec": {
@@ -325,7 +325,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "4fa64189cf8b9480",
+  "mark": "d5ce629b438faa10",
   "unchanged_days": 1
  }
 }
