@@ -76,7 +76,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "80d36374cc1d124d",
+  "mark": "86c971f8c4edcd05",
   "unchanged_days": 0
  },
  "google_ai": {
@@ -104,11 +104,11 @@
   "unchanged_days": 1
  },
  "hn_front": {
-  "count": 20,
+  "count": 21,
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "9a7151add33dc4e0",
+  "mark": "9869891e0e36c933",
   "unchanged_days": 0
  },
  "hn_pi": {
@@ -200,11 +200,11 @@
   "unchanged_days": 0
  },
  "openai": {
-  "count": 1480,
+  "count": 1481,
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-19",
-  "mark": "6fec1601e40ba55e",
+  "mark": "76a6c1b45ca802b1",
   "unchanged_days": 0
  },
  "owasp_genai": {
