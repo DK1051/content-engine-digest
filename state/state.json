@@ -76,7 +76,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-21",
-  "mark": "86c971f8c4edcd05",
+  "mark": "80d36374cc1d124d",
   "unchanged_days": 0
  },
  "google_ai": {
@@ -218,8 +218,8 @@
  "register_sec": {
   "count": 50,
   "drop_days": 0,
-  "fail_days": 0,
-  "fail_seen": "2026-12-16",
+  "fail_days": 1,
+  "fail_seen": "2026-12-21",
   "last_ok": "2026-12-21",
   "mark": "9265a99a17991910",
   "unchanged_days": 2

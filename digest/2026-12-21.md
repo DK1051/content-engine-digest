@@ -1,8 +1,8 @@
 # Daily research digest: 2026-12-21
 
-Made by the collector at 2026-12-21 00:23 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
+Made by the collector at 2026-12-21 00:44 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
 
-**HEALTH: 41 of 41 switched-on sources OK.** 4 more switched off.
+**HEALTH: 40 of 41 switched-on sources OK.** 4 more switched off.
 
 Each item appears in one day's digest only. What an earlier digest showed is left out here and counted.
 
@@ -13,8 +13,8 @@ The Note column of the table and everything under the section and source heading
 ## 1. AI
 - NEW 2026-12-20 | US Senate passes new chip export controls | https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/ | TechCrunch. The House could take up the bill on Monday. Listed on Techmeme.
 - NEW 2026-12-20 | OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics | https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/ | The Decoder. OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a... Also covered by: The Verge https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem.
-- NEW 2026-12-20 | Block Anthropic traffic from your websites | https://github.com/LEXUGE/robotic | Hacker News front page, 100 points or more. 1370 points and 584 comments on Hacker News, https://news.ycombinator.com/item?id=50976255.
-- NEW 2026-12-20 | I got a live feed of everyone's Gemini chat titles | https://paul.koeck.dev/writeups/gemini-chat-titles | Hacker News front page, 100 points or more. 358 points and 109 comments on Hacker News, https://news.ycombinator.com/item?id=50980867.
+- NEW 2026-12-20 | Block Anthropic traffic from your websites | https://github.com/LEXUGE/robotic | Hacker News front page, 100 points or more. 1377 points and 592 comments on Hacker News, https://news.ycombinator.com/item?id=50976255.
+- NEW 2026-12-20 | I got a live feed of everyone's Gemini chat titles | https://paul.koeck.dev/writeups/gemini-chat-titles | Hacker News front page, 100 points or more. 393 points and 122 comments on Hacker News, https://news.ycombinator.com/item?id=50980867.
 - NEW 2026-12-21 | OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI) | https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/ | Techmeme.
 - NEW 2026-12-21 | Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom's sustainability (Bloomberg) | https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan | Techmeme.
 - NEW 2026-12-20 | ‘Dune’ director says ‘there’s no AI in the film’ | https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/ | TechCrunch. "If it replaces human creativity, then there's a problem.".
@@ -45,13 +45,13 @@ The Note column of the table and everything under the section and source heading
 - NEW 2026-12-20 | Hacker sentenced for Russian-backed attacks on U.S. energy sector | https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/ | BleepingComputer. A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...].
 - NEW 2026-12-20 | Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm | https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/ | SecurityWeek. CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.
 - 2026-12-18 | How CISOs Are Compressing Post-Quantum Migration Plans | https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans | Dark Reading. Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.
-- (81 stories an earlier digest already showed are not repeated)
+- (67 stories an earlier digest already showed are not repeated)
 
 ## 3. AI security
 - NEW 2026-12-20 | How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down (Wall Street Journal) | https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc | Techmeme.
 - NEW 2026-12-20 | AI's "new physics of cyber" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad) | https://www.techmeme.com/261220/p19#a261220p19 | Techmeme.
 - NEW 2026-12-20 | Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense | https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/ | The Decoder. Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to...
-- (23 stories an earlier digest already showed are not repeated)
+- (19 stories an earlier digest already showed are not repeated)
 
 # Official records
 
@@ -99,7 +99,7 @@ Nothing new since the last digest.
 | WIRED (AI) | OK | 10 | 10 | 2026-12-20 | none |
 | IEEE Spectrum (AI) | OK | 30 | 2 | 2026-12-19 | none |
 | Import AI newsletter (Jack Clark) (AI) | OK | 10 | 0 | 2026-12-07 | unchanged for 7 days |
-| Simon Willison's blog (AI and security items only) | OK | 30 | 15 | 2026-12-20 | none |
+| Simon Willison's blog (AI and security items only) | OK | 30 | 14 | 2026-12-20 | none |
 | Techmeme (AI and security items only) | OK | 15 | 15 | 2026-12-21 | none |
 | Hacker News front page, 100 points or more (AI and security items only) | OK | 19 | 19 | 2026-12-20 | none |
 | 404 Media (AI and security items only) | OK | 15 | 10 | 2026-12-19 | none |
@@ -111,7 +111,7 @@ Nothing new since the last digest.
 | Krebs on Security (security) | OK | 10 | 0 | 2026-12-16 | none |
 | Dark Reading (security) | OK | 50 | 9 | 2026-12-18 | none |
 | Malwarebytes Labs (security) | OK | 20 | 8 | 2026-12-18 | none |
-| The Register (security) | OK | 50 | 20 | 2026-12-19 | none |
+| The Register (security) | FAILED | 0 | n/a | none | RuntimeError: the site answered 403 |
 | Ars Technica (security) | OK | 20 | 2 | 2026-12-18 | none |
 | TechCrunch (security) | OK | 20 | 3 | 2026-12-19 | none |
 | WIRED (security) | OK | 20 | 3 | 2026-12-19 | none |
@@ -131,4 +131,4 @@ Status words: OK = read and passed its checks. STALE = read, but nothing new for
 
 Breach data from Have I Been Pwned (https://haveibeenpwned.com), licence CC BY 4.0.
 
-END OF DIGEST: 35 items shown of 232 in the window, from 41 of 41 switched-on sources. 183 already shown by an earlier digest were not repeated. If this line is missing, the file was cut short.
+END OF DIGEST: 35 items shown of 212 in the window, from 40 of 41 switched-on sources. 165 already shown by an earlier digest were not repeated. If this line is missing, the file was cut short.
