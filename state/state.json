@@ -275,7 +275,8 @@
  "the_decoder": {
   "count": 10,
   "drop_days": 0,
-  "fail_days": 0,
+  "fail_days": 1,
+  "fail_seen": "2026-12-23",
   "last_ok": "2026-12-23",
   "mark": "423af8e50751daf1",
   "unchanged_days": 0
