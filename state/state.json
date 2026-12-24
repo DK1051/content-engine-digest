@@ -108,7 +108,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-24",
-  "mark": "813e35b231a57a28",
+  "mark": "078e85cbb6cacbdb",
   "unchanged_days": 0
  },
  "hn_pi": {
@@ -218,11 +218,11 @@
  "register_sec": {
   "count": 50,
   "drop_days": 0,
-  "fail_days": 1,
+  "fail_days": 0,
   "fail_seen": "2026-12-24",
-  "last_ok": "2026-12-23",
+  "last_ok": "2026-12-24",
   "mark": "453f5d761c0fdb0b",
-  "unchanged_days": 0
+  "unchanged_days": 1
  },
  "schneier": {
   "count": 10,
@@ -275,8 +275,8 @@
  "the_decoder": {
   "count": 10,
   "drop_days": 0,
-  "fail_days": 0,
-  "fail_seen": "2026-12-23",
+  "fail_days": 1,
+  "fail_seen": "2026-12-24",
   "last_ok": "2026-12-24",
   "mark": "42e6c9b809f68ace",
   "unchanged_days": 0
