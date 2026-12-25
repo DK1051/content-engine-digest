@@ -32,11 +32,11 @@
   "unchanged_days": 0
  },
  "ca_breach": {
-  "count": 5534,
+  "count": 5664,
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-25",
-  "mark": "dd478d37ef4a47f1",
+  "mark": "ca8068d0315d8f0d",
   "unchanged_days": 1
  },
  "cyberscoop": {
@@ -218,11 +218,11 @@
  "register_sec": {
   "count": 50,
   "drop_days": 0,
-  "fail_days": 1,
+  "fail_days": 0,
   "fail_seen": "2026-12-25",
-  "last_ok": "2026-12-24",
-  "mark": "453f5d761c0fdb0b",
-  "unchanged_days": 1
+  "last_ok": "2026-12-25",
+  "mark": "7f27923f659f5f45",
+  "unchanged_days": 0
  },
  "schneier": {
   "count": 10,
@@ -269,7 +269,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-25",
-  "mark": "3a24f9618c04b263",
+  "mark": "054968a5b0a8224d",
   "unchanged_days": 0
  },
  "the_decoder": {
