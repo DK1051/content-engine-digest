@@ -105,6 +105,12 @@ Known gaps:
 - If the repository is ever made public again, the saved posts in its history become public too.
 - The handle of each author is not requested, because X may bill it as an extra read. `X_WITH_AUTHOR_NAMES` switches it on.
 
+## Community sites (a second file, no key)
+
+`community.py` is a separate program. It reads public community sites (Hacker News, Stack Exchange, DEV, arXiv, Hugging Face) and writes `community/latest.md`: which discussions are active and how big they are, what people are asking, and what builders and researchers are putting out, sorted into the same three subjects. It only reads, uses no key and stores no author field. It starts by itself each time the news collector finishes.
+
+`COMMUNITY.md` lists every site considered: what each allows, where that rule was read, which are switched off, and what the owner would have to provide for the ones that need a key, an account or approval.
+
 ## How to read a digest
 
 - The first lines give the health of the run, for example `HEALTH: 40 of 41 switched-on sources OK`.
@@ -120,6 +126,10 @@ Known gaps:
 - `collect.py`: the program. `python3 collect.py --selftest` runs its 118 built-in checks with no internet.
 - `.github/workflows/collect.yml`: the daily schedule.
 - `digest/YYYY-MM-DD.md` and `digest/latest.md`: the output.
+- `community.py`: the community program. `python3 community.py --selftest` runs its 67 built-in checks with no internet.
+- `.github/workflows/community.yml`: starts it after each run of the news collector.
+- `community/YYYY-MM-DD.md` and `community/latest.md`: its output. `state/community.json`: what it has already shown.
+- `COMMUNITY.md`: the list of sites, their rules and what each would need.
 - `state/state.json`: what the collector remembers about each source between days.
 - `state/seen.json`: which items a digest has already shown, so none is shown twice.
 - `state/x_pull.json`: the last good answer from each X search, kept so a second run does not pay again. Only exists once X is switched on.
