@@ -104,11 +104,11 @@
   "unchanged_days": 2
  },
  "hn_front": {
-  "count": 16,
+  "count": 15,
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-26",
-  "mark": "9dda0c5fbe859869",
+  "mark": "c693466b056e3cd9",
   "unchanged_days": 0
  },
  "hn_pi": {
@@ -269,7 +269,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-26",
-  "mark": "0e75707981efb917",
+  "mark": "df409db6a5e9f3b4",
   "unchanged_days": 0
  },
  "the_decoder": {
