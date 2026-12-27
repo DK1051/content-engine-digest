@@ -104,11 +104,11 @@
   "unchanged_days": 3
  },
  "hn_front": {
-  "count": 17,
+  "count": 18,
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-27",
-  "mark": "301188ab5b1721ed",
+  "mark": "1a374e83b40c22b6",
   "unchanged_days": 0
  },
  "hn_pi": {
@@ -218,8 +218,8 @@
  "register_sec": {
   "count": 50,
   "drop_days": 0,
-  "fail_days": 0,
-  "fail_seen": "2026-12-25",
+  "fail_days": 1,
+  "fail_seen": "2026-12-27",
   "last_ok": "2026-12-27",
   "mark": "7f27923f659f5f45",
   "unchanged_days": 2

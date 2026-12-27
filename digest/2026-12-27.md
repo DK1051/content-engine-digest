@@ -1,8 +1,8 @@
 # Daily research digest: 2026-12-27
 
-Made by the collector at 2026-12-27 00:45 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
+Made by the collector at 2026-12-27 01:01 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
 
-**HEALTH: 41 of 41 switched-on sources OK.** 4 more switched off.
+**HEALTH: 40 of 41 switched-on sources OK.** 4 more switched off.
 
 Each item appears in one day's digest only. What an earlier digest showed is left out here and counted.
 
@@ -12,7 +12,7 @@ The Note column of the table and everything under the section and source heading
 
 ## 1. AI
 - NEW 2026-12-26 | Don't push ChatGPT and other chatbots too hard on medical advice, study warns | https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/ | The Decoder. GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of... Also covered by: TechCrunch https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/.
-- NEW 2026-12-26 | Frontier AI arrives in laptop-sized open models approximately 11 months later | https://epoch.ai/data-insights/laptop-open-models-eci-gap | Hacker News front page, 100 points or more. 746 points and 316 comments on Hacker News, https://news.ycombinator.com/item?id=51062875.
+- NEW 2026-12-26 | Frontier AI arrives in laptop-sized open models approximately 11 months later | https://epoch.ai/data-insights/laptop-open-models-eci-gap | Hacker News front page, 100 points or more. 755 points and 320 comments on Hacker News, https://news.ycombinator.com/item?id=51062875.
 - NEW 2026-12-26 | Abandonment of safe medical advice by LLMs under patient resistance | https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F | Hacker News front page, 100 points or more. 179 points and 191 comments on Hacker News, https://news.ycombinator.com/item?id=51058031.
 - NEW 2026-12-26 | AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...) | https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era | Techmeme.
 - NEW 2026-12-26 | Anthropic's internal "Model 7" can solve complex problems without showing its work | https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/ | The Decoder. Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much "in its head" could make AI systems...
@@ -35,14 +35,14 @@ The Note column of the table and everything under the section and source heading
 - (27 stories an earlier digest already showed are not repeated)
 
 ## 2. Cybersecurity
-- NEW 2026-12-26 | London's facial recognition cameras blur the lines between security and privacy | https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr | Hacker News front page, 100 points or more. 122 points and 146 comments on Hacker News, https://news.ycombinator.com/item?id=51059804.
+- NEW 2026-12-26 | London's facial recognition cameras blur the lines between security and privacy | https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr | Hacker News front page, 100 points or more. 124 points and 146 comments on Hacker News, https://news.ycombinator.com/item?id=51059804.
 - NEW 2026-12-26 | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals | https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/ | BleepingComputer. Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious...
 - NEW 2026-12-26 | Kali Linux 2026.4 released with 5 new tools, GNOME 51 | https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/ | BleepingComputer. Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches....
 - NEW 2026-12-26 | Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs | https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html | The Hacker News. Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers. The incident...
 - NEW 2026-12-26 | A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal) | https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0?st=Yx3JsG&reflink=desktopwebshare_permalink | Techmeme.
 - NEW 2026-12-26 | Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (Josh Spero/Financial Times) | https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c | Techmeme.
 - NEW 2026-12-26 | WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data | https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html | The Hacker News. Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According...
-- (61 stories an earlier digest already showed are not repeated)
+- (59 stories an earlier digest already showed are not repeated)
 
 ## 3. AI security
 - NEW 2026-12-26 | North Korean crypto hacks are reportedly powered by AI and social engineering | https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/ | TechCrunch. vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.
@@ -94,7 +94,7 @@ Nothing new in the window.
 | Import AI newsletter (Jack Clark) (AI) | OK | 10 | 0 | 2026-12-07 | unchanged for 13 days |
 | Simon Willison's blog (AI and security items only) | OK | 30 | 7 | 2026-12-26 | none |
 | Techmeme (AI and security items only) | OK | 15 | 15 | 2026-12-26 | none |
-| Hacker News front page, 100 points or more (AI and security items only) | OK | 17 | 17 | 2026-12-26 | none |
+| Hacker News front page, 100 points or more (AI and security items only) | OK | 18 | 18 | 2026-12-26 | none |
 | 404 Media (AI and security items only) | OK | 15 | 6 | 2026-12-26 | none |
 | NIST news (AI and security items only) | OK | 40 | 0 | 2026-12-18 | unchanged for 8 days |
 | BleepingComputer (security) | OK | 15 | 15 | 2026-12-26 | none |
@@ -104,7 +104,7 @@ Nothing new in the window.
 | Krebs on Security (security) | OK | 10 | 0 | 2026-12-21 | none |
 | Dark Reading (security) | OK | 49 | 6 | 2026-12-24 | 1 items dated in the future were left out |
 | Malwarebytes Labs (security) | OK | 20 | 3 | 2026-12-24 | none |
-| The Register (security) | OK | 50 | 3 | 2026-12-24 | none |
+| The Register (security) | FAILED | 0 | n/a | none | ParseError: not well-formed (invalid token): line 7, column 22 |
 | Ars Technica (security) | OK | 20 | 0 | 2026-12-18 | unchanged for 8 days |
 | TechCrunch (security) | OK | 20 | 4 | 2026-12-26 | none |
 | WIRED (security) | OK | 20 | 3 | 2026-12-26 | none |
@@ -124,4 +124,4 @@ Status words: OK = read and passed its checks. STALE = read, but nothing new for
 
 Breach data from Have I Been Pwned (https://haveibeenpwned.com), licence CC BY 4.0.
 
-END OF DIGEST: 31 items shown of 153 in the window, from 41 of 41 switched-on sources. 109 already shown by an earlier digest were not repeated. If this line is missing, the file was cut short.
+END OF DIGEST: 31 items shown of 150 in the window, from 40 of 41 switched-on sources. 107 already shown by an earlier digest were not repeated. If this line is missing, the file was cut short.
