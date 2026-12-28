@@ -104,11 +104,11 @@
   "unchanged_days": 4
  },
  "hn_front": {
-  "count": 22,
+  "count": 15,
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-28",
-  "mark": "f4500d951ec4eefc",
+  "mark": "f0465c4d0747c9fd",
   "unchanged_days": 0
  },
  "hn_pi": {

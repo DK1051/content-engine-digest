@@ -1,6 +1,6 @@
 # Daily research digest: 2026-12-28
 
-Made by the collector at 2026-12-28 01:04 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
+Made by the collector at 2026-12-28 01:42 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
 
 **HEALTH: 41 of 41 switched-on sources OK.** 4 more switched off.
 
@@ -12,9 +12,8 @@ The Note column of the table and everything under the section and source heading
 
 ## 1. AI
 - NEW 2026-12-27 | Dedicated cryptanalysis safeguards for Gemini | https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ | Google DeepMind blog, its own announcement. Also covered by: The Decoder https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/. Listed on Techmeme.
-- NEW 2026-12-27 | AI debt insurance cost surges to record level | https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de | Hacker News front page, 100 points or more. Listed on Techmeme. 171 points and 97 comments on Hacker News, https://news.ycombinator.com/item?id=51077249.
-- NEW 2026-12-27 | Japan's word of the year is 'gyurareru', a term for losing your job to AI | https://www.nippon.com/en/articles/-/58275 | Hacker News front page, 100 points or more. 510 points and 249 comments on Hacker News, https://news.ycombinator.com/item?id=51072023.
-- NEW 2026-12-27 | Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023 | https://epoch.ai/data-insights/nvidia-euv-capacity-share | Hacker News front page, 100 points or more. 346 points and 276 comments on Hacker News, https://news.ycombinator.com/item?id=51073598.
+- NEW 2026-12-27 | AI debt insurance cost surges to record level | https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de | Hacker News front page, 100 points or more. Listed on Techmeme. 176 points and 110 comments on Hacker News, https://news.ycombinator.com/item?id=51077249.
+- NEW 2026-12-27 | Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023 | https://epoch.ai/data-insights/nvidia-euv-capacity-share | Hacker News front page, 100 points or more. 355 points and 281 comments on Hacker News, https://news.ycombinator.com/item?id=51073598.
 - NEW 2026-12-28 | A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers (Jim Carlton/Wall Street Journal) | https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?st=Pufc3T | Techmeme.
 - NEW 2026-12-27 | AI models think GPT-6.2 Astra is hilarious, humans don't | https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/ | The Decoder. In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and...
 - NEW 2026-12-27 | Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times) | https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html?unlocked_article_code=1.a1E.QH9T.X-ciRtCp7t8Q&smid=url-share | Techmeme.
@@ -27,8 +26,7 @@ The Note column of the table and everything under the section and source heading
 - (21 stories an earlier digest already showed are not repeated)
 
 ## 2. Cybersecurity
-- NEW 2026-12-27 | New Collision Attacks on SHA-512 | https://eprint.iacr.org/2026/3595 | Hacker News front page, 100 points or more. 543 points and 169 comments on Hacker News, https://news.ycombinator.com/item?id=51072633.
-- NEW 2026-12-27 | Windows 3.1 source code leaked | https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/ | Hacker News front page, 100 points or more. 152 points and 30 comments on Hacker News, https://news.ycombinator.com/item?id=51075782.
+- NEW 2026-12-27 | New Collision Attacks on SHA-512 | https://eprint.iacr.org/2026/3595 | Hacker News front page, 100 points or more. 548 points and 170 comments on Hacker News, https://news.ycombinator.com/item?id=51072633.
 - NEW 2026-12-27 | Vodafone says cyberattack affected ‘limited information about some customers’ | https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/ | TechCrunch. Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.".
 - NEW 2026-12-27 | Vodafone data breach exposes banking details of some UK customers | https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/ | BleepingComputer. Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...].
 - NEW 2026-12-27 | Rogers warns of data breach impacting internet and TV customers | https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/ | BleepingComputer. Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...].
@@ -89,7 +87,7 @@ Nothing new in the window.
 | Import AI newsletter (Jack Clark) (AI) | OK | 10 | 0 | 2026-12-07 | unchanged for 14 days |
 | Simon Willison's blog (AI and security items only) | OK | 30 | 8 | 2026-12-27 | none |
 | Techmeme (AI and security items only) | OK | 15 | 15 | 2026-12-28 | none |
-| Hacker News front page, 100 points or more (AI and security items only) | OK | 22 | 21 | 2026-12-27 | none |
+| Hacker News front page, 100 points or more (AI and security items only) | OK | 15 | 14 | 2026-12-27 | none |
 | 404 Media (AI and security items only) | OK | 15 | 4 | 2026-12-26 | none |
 | NIST news (AI and security items only) | OK | 40 | 0 | 2026-12-18 | unchanged for 9 days |
 | BleepingComputer (security) | OK | 15 | 11 | 2026-12-27 | none |
@@ -119,4 +117,4 @@ Status words: OK = read and passed its checks. STALE = read, but nothing new for
 
 Breach data from Have I Been Pwned (https://haveibeenpwned.com), licence CC BY 4.0.
 
-END OF DIGEST: 26 items shown of 108 in the window, from 41 of 41 switched-on sources. 69 already shown by an earlier digest were not repeated. If this line is missing, the file was cut short.
+END OF DIGEST: 24 items shown of 106 in the window, from 41 of 41 switched-on sources. 69 already shown by an earlier digest were not repeated. If this line is missing, the file was cut short.
