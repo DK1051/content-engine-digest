@@ -3,328 +3,330 @@
   "count": 15,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "0054f35434bb58cc",
+  "last_ok": "2026-12-30",
+  "mark": "f163898833d63c4c",
   "unchanged_days": 0
  },
  "ars_ai": {
   "count": 20,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "f443480ec2a94f8c",
-  "unchanged_days": 0
+  "last_ok": "2026-12-30",
+  "mark": "1df8ba6edf26ef0c",
+  "unchanged_days": 1
  },
  "ars_sec": {
   "count": 20,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "61b5993114fb877e",
-  "unchanged_days": 0
+  "last_ok": "2026-12-30",
+  "mark": "631030b75715475a",
+  "unchanged_days": 1
  },
  "bleeping": {
   "count": 15,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "fe0dc5b0a11289b3",
+  "last_ok": "2026-12-30",
+  "mark": "6b05417ee6efb6c5",
   "unchanged_days": 0
  },
  "ca_breach": {
-  "count": 5502,
+  "count": 5534,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "993869cb3ea3e9e3",
-  "unchanged_days": 2
+  "last_ok": "2026-12-30",
+  "mark": "dd478d37ef4a47f1",
+  "unchanged_days": 4
  },
  "cyberscoop": {
   "count": 10,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "dd7006cf13449f93",
+  "last_ok": "2026-12-30",
+  "mark": "e272b9c05495d59a",
   "unchanged_days": 0
  },
  "darkreading": {
-  "count": 50,
+  "count": 49,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "f7997fb8a9357451",
+  "last_ok": "2026-12-30",
+  "mark": "e1fbe23f8b5d8b43",
   "unchanged_days": 0
  },
  "deepmind": {
   "count": 100,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "2f36bd9108d3b93b",
-  "unchanged_days": 0
+  "last_ok": "2026-12-30",
+  "mark": "5e0c8a948ee27b2b",
+  "unchanged_days": 2
  },
  "embracethered": {
-  "count": 233,
+  "count": 234,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "c3fc6738a3333fcc",
+  "last_ok": "2026-12-30",
+  "mark": "d242ff0622720af4",
   "unchanged_days": 0
  },
  "ftc": {
   "count": 10,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "b92a4b2186d934a2",
-  "unchanged_days": 3
+  "last_ok": "2026-12-30",
+  "mark": "d08e6606a006dfcf",
+  "unchanged_days": 7
  },
  "google_ai": {
   "count": 20,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "ea6a2685a80d5070",
+  "last_ok": "2026-12-30",
+  "mark": "6a3135911c6a4893",
   "unchanged_days": 0
  },
  "hibp": {
-  "count": 1062,
+  "count": 1067,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "f013a2fe6065c1b4",
+  "last_ok": "2026-12-30",
+  "mark": "a58ca17056f2556f",
   "unchanged_days": 1
  },
  "hn_aisec": {
   "count": 30,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "ce1d0283447d1bea",
+  "last_ok": "2026-12-30",
+  "mark": "d7ce148e2e6e4968",
   "unchanged_days": 0
  },
  "hn_front": {
-  "count": 18,
+  "count": 17,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "e625a5b3598bf92b",
+  "last_ok": "2026-12-30",
+  "mark": "a2accaf911e1fc48",
   "unchanged_days": 0
  },
  "hn_pi": {
   "count": 30,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
+  "last_ok": "2026-12-30",
   "mark": "e0b839e508b6060f",
-  "unchanged_days": 0
+  "unchanged_days": 16
  },
  "ic3": {
   "count": 5,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "ea099f9528e56e78",
-  "unchanged_days": 6
+  "last_ok": "2026-12-30",
+  "mark": "b29235440357c67c",
+  "unchanged_days": 12
  },
  "ieee_ai": {
   "count": 30,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "77e400e3f26ee03f",
+  "last_ok": "2026-12-30",
+  "mark": "bb60a3fad5c6cc22",
   "unchanged_days": 0
  },
  "import_ai": {
   "count": 10,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
+  "last_ok": "2026-12-30",
   "mark": "493b737d330348f4",
-  "unchanged_days": 0
+  "unchanged_days": 16
  },
  "kev": {
-  "count": 1826,
+  "count": 1874,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "9adc0e28ef164117",
-  "unchanged_days": 2
+  "last_ok": "2026-12-30",
+  "mark": "538284bab897231d",
+  "unchanged_days": 0
  },
  "krebs": {
   "count": 10,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "890ebeb1bd0123eb",
+  "last_ok": "2026-12-30",
+  "mark": "00d5d788632a5be8",
   "unchanged_days": 0
  },
  "malwarebytes": {
   "count": 20,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "9b6182d2b947df86",
+  "last_ok": "2026-12-30",
+  "mark": "b4ab7f199e4a3998",
   "unchanged_days": 0
  },
  "mit_tr_ai": {
   "count": 10,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "52a5a01d7ff4e4c1",
-  "unchanged_days": 0
+  "last_ok": "2026-12-30",
+  "mark": "24c2c33fcd39d443",
+  "unchanged_days": 5
  },
  "ms_sec": {
   "count": 10,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "c5f1c8c8faba82d7",
-  "unchanged_days": 0
+  "last_ok": "2026-12-30",
+  "mark": "a35a7eacb88092b2",
+  "unchanged_days": 6
  },
  "ncsc": {
   "count": 20,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "ded0b386b9a2d3e8",
-  "unchanged_days": 4
+  "last_ok": "2026-12-30",
+  "mark": "4648ad97483352e3",
+  "unchanged_days": 13
  },
  "nist": {
   "count": 40,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "6833219c69e8d2a0",
-  "unchanged_days": 0
+  "last_ok": "2026-12-30",
+  "mark": "4e00562af778a854",
+  "unchanged_days": 11
  },
  "openai": {
-  "count": 1459,
+  "count": 1492,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "0b2a12219aa763be",
-  "unchanged_days": 0
+  "last_ok": "2026-12-30",
+  "mark": "bcfba7bf27e4fafd",
+  "unchanged_days": 5
  },
  "owasp_genai": {
   "count": 10,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
+  "last_ok": "2026-12-30",
   "mark": "7f035dc948b05e8a",
-  "unchanged_days": 0
+  "unchanged_days": 16
  },
  "register_sec": {
   "count": 50,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "73b26855a8192d14",
-  "unchanged_days": 0
+  "fail_seen": "2026-12-29",
+  "last_ok": "2026-12-30",
+  "mark": "3506ac1c295ff0d9",
+  "unchanged_days": 1
  },
  "schneier": {
   "count": 10,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "834090222897476c",
+  "last_ok": "2026-12-30",
+  "mark": "ca0b1d16d7fdc06c",
   "unchanged_days": 0
  },
  "securityweek": {
   "count": 10,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "8d14e894d2190040",
+  "last_ok": "2026-12-30",
+  "mark": "a833d9613af40089",
   "unchanged_days": 0
  },
  "simonw": {
   "count": 30,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "958542d11027ada0",
+  "last_ok": "2026-12-30",
+  "mark": "a8235d8c44f5cbc0",
   "unchanged_days": 0
  },
  "techcrunch_ai": {
   "count": 20,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "96ed943c17661ac9",
+  "last_ok": "2026-12-30",
+  "mark": "79bfefecd5f8aead",
   "unchanged_days": 0
  },
  "techcrunch_sec": {
   "count": 20,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "c164d8fd2939974d",
-  "unchanged_days": 0
+  "last_ok": "2026-12-30",
+  "mark": "750e79a255e32143",
+  "unchanged_days": 2
  },
  "techmeme": {
   "count": 15,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "4badf9a8a54cdfdb",
+  "last_ok": "2026-12-30",
+  "mark": "4376177b1b74f027",
   "unchanged_days": 0
  },
  "the_decoder": {
   "count": 10,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "7ca89f2ea20cce80",
+  "fail_seen": "2026-12-24",
+  "last_ok": "2026-12-30",
+  "mark": "2b4fcebeca5616f5",
   "unchanged_days": 0
  },
  "thehackernews": {
   "count": 50,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "52d5a6b1a0838d11",
+  "last_ok": "2026-12-30",
+  "mark": "d4016aa923b091d5",
   "unchanged_days": 0
  },
  "therecord": {
   "count": 5,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "af8c776e22276762",
+  "last_ok": "2026-12-30",
+  "mark": "31a5c9328bf0db65",
   "unchanged_days": 0
  },
  "trailofbits": {
   "count": 20,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "2ab2d37de6529162",
-  "unchanged_days": 0
+  "last_ok": "2026-12-30",
+  "mark": "07dc083c8a29d002",
+  "unchanged_days": 5
  },
  "verge_ai": {
   "count": 10,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "e7b6f250f3c3ce20",
+  "last_ok": "2026-12-30",
+  "mark": "c9ed8df745910b1d",
   "unchanged_days": 0
  },
  "wired_ai": {
   "count": 10,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "9d2f513d65062d09",
+  "last_ok": "2026-12-30",
+  "mark": "216d677c416acca3",
   "unchanged_days": 0
  },
  "wired_sec": {
   "count": 20,
   "drop_days": 0,
   "fail_days": 0,
-  "last_ok": "2026-12-14",
-  "mark": "241845ae6a9ba68d",
+  "last_ok": "2026-12-30",
+  "mark": "f5c0785e8bfb2790",
   "unchanged_days": 0
  }
 }
