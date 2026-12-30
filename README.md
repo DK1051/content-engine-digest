@@ -126,7 +126,7 @@ Known gaps:
 - `collect.py`: the program. `python3 collect.py --selftest` runs its 118 built-in checks with no internet.
 - `.github/workflows/collect.yml`: the daily schedule.
 - `digest/YYYY-MM-DD.md` and `digest/latest.md`: the output.
-- `community.py`: the community program. `python3 community.py --selftest` runs its 69 built-in checks with no internet.
+- `community.py`: the community program. `python3 community.py --selftest` runs its 70 built-in checks with no internet.
 - `.github/workflows/community.yml`: starts it after each run of the news collector.
 - `community/YYYY-MM-DD.md` and `community/latest.md`: its output. `state/community.json`: what it has already shown.
 - `COMMUNITY.md`: the list of sites, their rules and what each would need.

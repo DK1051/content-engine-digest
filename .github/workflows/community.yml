@@ -10,9 +10,6 @@ on:
     workflows: ["Collect official sources"]
     types: [completed]
   workflow_dispatch:
-  # TEMPORARY, for testing on this branch only. Removed before the pull request is ready.
-  push:
-    branches: [community-sources]
 
 permissions:
   contents: write

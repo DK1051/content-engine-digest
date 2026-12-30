@@ -95,7 +95,9 @@ def parse_hn(text):
         return {"date": datetime.fromtimestamp(int(h["created_at_i"]), UTC), "title": str(h.get("title") or "").strip(),
                 "link": thread, "article": https_or_blank(h.get("url")),
                 "size": f"{points} points, {comments} comments", "weight": points + 2 * comments,
-                "points": points, "comments": comments}
+                "points": points, "comments": comments,
+                # an outside page without https is not linked, but the line must not read as "no outside page"
+                "plain": str(h.get("url") or "").strip().lower().startswith("http://")}
     return core.each(json.loads(text)["hits"], build)
 
 
@@ -462,6 +464,7 @@ def data_file(now, rows):
         out.append({"site": e["platform"], "source": e["source"], "kind": e["kind"], "subject": e["subject"],
                     "title": core.clean(e["title"], 200), "link": core.safe_link(e["link"]),
                     "points_at": core.safe_link(e["article"]) if e.get("article") else "",
+                    "points_at_plain": bool(e.get("plain")),
                     "points": whole(e.get("points")), "comments": whole(e.get("comments")),
                     "posted": posted.strftime("%Y-%m-%dT%H:%M:%SZ") if posted else "",
                     "age_hours": round(max(0.0, (now - posted).total_seconds() / 3600), 2) if posted else None})
@@ -475,6 +478,8 @@ def item_line(entry):
              "thread: " + core.safe_link(entry["link"])]
     if entry.get("article"):
         parts.append("points at: " + core.safe_link(entry["article"]))
+    elif entry.get("plain"):
+        parts.append("points at: an outside page without https (address not shown)")
     for other in entry["also"][:2]:
         parts.append(f'also on {other["platform"]} ({other["size"]}): {core.safe_link(other["link"])}')
     return "- " + " | ".join(parts)
@@ -711,6 +716,10 @@ def selftest():
           hits[0]["link"] == "https://news.ycombinator.com/item?id=1" and hits[0]["article"] == "https://example.org/a"
           and hits[0]["size"] == "10 points, 4 comments" and hits[0]["weight"] == 18)
     check("Hacker News: a non-https article link is dropped, the thread link stays", hits[1]["article"] == "" and hits[1]["link"].endswith("id=2"))
+    check("Hacker News: a dropped non-https link is still marked, so the item does not read as a text post",
+          hits[1]["plain"] is True and hits[0]["plain"] is False
+          and "outside page without https" in item_line(dict(hits[1], platform="Hacker News", also=[]))
+          and "plain.example" not in item_line(dict(hits[1], platform="Hacker News", also=[])))
     check("Hacker News: a damaged hit becomes a blank item, not a crash",
           parse_hn(json.dumps({"hits": [{"objectID": "x"}]}))[0].get("title") == "")
     lob = parse_lobsters(json.dumps([{"short_id": "q1", "created_at": "2099-03-10T06:00:00.000-05:00", "title": "T",
@@ -837,8 +846,8 @@ def selftest():
               and len({i["link"] for i in data["items"]}) == len(data["items"]))
         check("data file: points, comments and age are plain numbers and there is no author field",
               len(hot) == 1 and hot[0]["points"] == 250 and hot[0]["comments"] == 90 and hot[0]["age_hours"] == 6.0
-              and set(hot[0]) == {"site", "source", "kind", "subject", "title", "link", "points_at", "points",
-                                  "comments", "posted", "age_hours"})
+              and set(hot[0]) == {"site", "source", "kind", "subject", "title", "link", "points_at", "points_at_plain",
+                                  "points", "comments", "posted", "age_hours"})
         shown_first = stats["shown"]
         code2, text2, stats2, _ = run(tmp, "", now, fx, quiet=True, all_on=True)
         check("second run the same day shows the same items again", code2 == 0 and stats2["shown"] == shown_first and stats2["held_back"] == 0)
