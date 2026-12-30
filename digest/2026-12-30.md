@@ -1,6 +1,6 @@
 # Daily research digest: 2026-12-30
 
-Made by the collector at 2026-12-30 01:52 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
+Made by the collector at 2026-12-30 02:15 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
 
 **HEALTH: 40 of 41 switched-on sources OK.** 4 more switched off.
 ATTENTION, a source needs a look: Import AI newsletter (Jack Clark) (AI) has only old items (newest item is 22 days old; unchanged for 16 days).
@@ -13,7 +13,7 @@ The Note column of the table and everything under the section and source heading
 
 ## 1. AI
 - NEW 2026-12-29 | Someone may have proved part of the "grand unified theory of mathematics" with AI | https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/ | The Decoder. An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent... Listed on Techmeme.
-- NEW 2026-12-29 | Small, quirky, needy: building language models from scratch [video] | https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch | Hacker News front page, 100 points or more. 239 points and 26 comments on Hacker News, https://news.ycombinator.com/item?id=51106023.
+- NEW 2026-12-29 | Small, quirky, needy: building language models from scratch [video] | https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch | Hacker News front page, 100 points or more. 242 points and 27 comments on Hacker News, https://news.ycombinator.com/item?id=51106023.
 - NEW 2026-12-29 | 60 of our biggest announcements in 2026 | https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/ | Google AI blog, its own announcement. A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.
 - NEW 2026-12-29 | The latest AI news we announced in December 2026 | https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/ | Google AI blog, its own announcement. Here are Google’s latest AI updates from December 2026.
 - NEW 2026-12-30 | How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography's credibility as a 200-year-old institution (Jason Farago/New York Times) | https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html?unlocked_article_code=1.blE.7Y4s.F1YCmEZcKRb4&smid=url-share | Techmeme.
@@ -38,13 +38,13 @@ The Note column of the table and everything under the section and source heading
 - NEW 2026-12-29 | Get Ready for AI in Your Brain | https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/ | WIRED. AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.
 - NEW 2026-12-29 | AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest | https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/ | The Decoder. Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent...
 - (1 more ranked lower are not shown, today or later)
-- (20 stories an earlier digest already showed are not repeated)
+- (19 stories an earlier digest already showed are not repeated)
 
 ## 2. Cybersecurity
-- NEW 2026-12-29 | A 26-year-old glibc bug that gives you root without a password | https://wakefield.co/research/glibc-local-privilege-escalation | Hacker News front page, 100 points or more. Listed on Techmeme. 737 points and 283 comments on Hacker News, https://news.ycombinator.com/item?id=51109070.
-- NEW 2026-12-29 | Happy 17th Birthday to KrebsOnSecurity.com | https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ | Krebs on Security. KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far... 108 points and 6 comments on Hacker News, https://news.ycombinator.com/item?id=51111927.
+- NEW 2026-12-29 | A 26-year-old glibc bug that gives you root without a password | https://wakefield.co/research/glibc-local-privilege-escalation | Hacker News front page, 100 points or more. Listed on Techmeme. 760 points and 295 comments on Hacker News, https://news.ycombinator.com/item?id=51109070.
+- NEW 2026-12-29 | Happy 17th Birthday to KrebsOnSecurity.com | https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ | Krebs on Security. KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far... 125 points and 7 comments on Hacker News, https://news.ycombinator.com/item?id=51111927.
 - NEW 2026-12-29 | Red Hat takes Ansible Galaxy offline following security breach | https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/ | BleepingComputer. Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]. Also covered by: SecurityWeek https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/.
-- NEW 2026-12-29 | We have forgotten that privacy is a means, not a goal [video] | https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal | Hacker News front page, 100 points or more. 150 points and 72 comments on Hacker News, https://news.ycombinator.com/item?id=51108394.
+- NEW 2026-12-29 | We have forgotten that privacy is a means, not a goal [video] | https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal | Hacker News front page, 100 points or more. 152 points and 75 comments on Hacker News, https://news.ycombinator.com/item?id=51108394.
 - NEW 2026-12-29 | Wyoming latest state to declare state of emergency after series of cyber intrusions | https://therecord.media/wyoming-state-government-cyberattacks | The Record. The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”.
 - NEW 2026-12-29 | PaperCut patches seven flaws exploited in zero-day attacks | https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/ | BleepingComputer. PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...].
 - NEW 2026-12-29 | Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty | https://therecord.media/starlink-hack-vienna-students | The Record. Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.
@@ -76,6 +76,7 @@ New coverage of stories an earlier digest already showed:
 - NEW 2026-12-29 | PlayStation has been training AI on your personal data for months | https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training | The Verge. Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a... Listed on Techmeme.
 - NEW 2026-12-29 | Google confirms hackers stole Gemini 4 AI model code in breach | https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/ | BleepingComputer. Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]. Also covered by: The Hacker News https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html.
 - NEW 2026-12-29 | Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895) | https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/ | Embrace The Red, its own announcement. Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw...
+- NEW 2026-12-30 | Why One-Size-Fits-All AI Governance Fails in APAC | https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac | Dark Reading. Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.
 - NEW 2026-12-29 | An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware (Patrick Wardle/Objective-See's Blog) | https://objective-see.org/blog/blog_0x8B.html | Techmeme.
 - NEW 2026-12-29 | Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be "hard" to recreate from the stolen copies (Financial Times) | https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?accessToken=zwAAAaLD8BTtkdOFqPTa6D9LYNOJA-Q435MNVA.MEQCIDGz_py6K4vp077gc_AtYN7HYwsVPRcSdqBht7z-cj7hAiAqSVwiMTSdLiWAg6RAdA7Z290rZ1lbTNs_TyjUFGEAEQ&sharetype=gift&token=6c48ca16-d288-4da6-8f1e-f45aea1fa435&syn-25a6b1a6=1 | Techmeme.
 - NEW 2026-12-29 | Sony notifies players their data may be used for AI training, months after changing privacy policy | https://therecord.media/playstation-privacy-policy-ai | The Record. Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.
@@ -87,8 +88,7 @@ New coverage of stories an earlier digest already showed:
 - NEW 2026-12-29 | Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices | https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/ | CyberScoop. As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data.
 - NEW 2026-12-29 | Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code | https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html | The Hacker News. Anthropic on Tuesday said it has removed an "intrusive module" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted...
 - NEW 2026-12-29 | Testing environment for two AI models penetrated by attacker, Google says | https://therecord.media/google-gemini-cyberattack-ai | The Record. A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.
-- NEW 2026-12-29 | Hidden Claude Code data collector used on less than 10% of users | https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/ | BleepingComputer. Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...].
-- (6 more ranked lower are not shown, today or later)
+- (7 more ranked lower are not shown, today or later)
 - (15 stories an earlier digest already showed are not repeated)
 
 # Official records
@@ -133,13 +133,13 @@ Nothing new in the window.
 | The Decoder (AI) | OK | 10 | 10 | 2026-12-29 | none |
 | MIT Technology Review (AI) | OK | 10 | 0 | 2026-12-24 | none |
 | Ars Technica (AI) | OK | 20 | 1 | 2026-12-28 | none |
-| The Verge (AI) | OK | 10 | 7 | 2026-12-29 | none |
+| The Verge (AI) | OK | 10 | 6 | 2026-12-29 | none |
 | WIRED (AI) | OK | 10 | 8 | 2026-12-29 | none |
 | IEEE Spectrum (AI) | OK | 30 | 4 | 2026-12-29 | none |
 | Import AI newsletter (Jack Clark) (AI) | STALE | 10 | 0 | 2026-12-07 | newest item is 22 days old; unchanged for 16 days |
 | Simon Willison's blog (AI and security items only) | OK | 30 | 7 | 2026-12-30 | none |
 | Techmeme (AI and security items only) | OK | 15 | 15 | 2026-12-30 | none |
-| Hacker News front page, 100 points or more (AI and security items only) | OK | 16 | 16 | 2026-12-29 | none |
+| Hacker News front page, 100 points or more (AI and security items only) | OK | 17 | 17 | 2026-12-29 | none |
 | 404 Media (AI and security items only) | OK | 15 | 3 | 2026-12-29 | none |
 | NIST news (AI and security items only) | OK | 40 | 0 | 2026-12-18 | unchanged for 11 days |
 | BleepingComputer (security) | OK | 15 | 15 | 2026-12-29 | none |
@@ -147,7 +147,7 @@ Nothing new in the window.
 | The Record (security) | OK | 5 | 5 | 2026-12-29 | none |
 | SecurityWeek (security) | OK | 10 | 10 | 2026-12-29 | none |
 | Krebs on Security (security) | OK | 10 | 1 | 2026-12-29 | none |
-| Dark Reading (security) | OK | 49 | 4 | 2026-12-29 | 1 items dated in the future were left out |
+| Dark Reading (security) | OK | 49 | 5 | 2026-12-30 | 1 items dated in the future were left out |
 | Malwarebytes Labs (security) | OK | 20 | 3 | 2026-12-29 | none |
 | The Register (security) | OK | 50 | 4 | 2026-12-28 | none |
 | Ars Technica (security) | OK | 20 | 1 | 2026-12-28 | none |
@@ -169,4 +169,4 @@ Status words: OK = read and passed its checks. STALE = read, but nothing new for
 
 Breach data from Have I Been Pwned (https://haveibeenpwned.com), licence CC BY 4.0.
 
-END OF DIGEST: 71 items shown of 162 in the window, from 41 of 41 switched-on sources. 62 already shown by an earlier digest were not repeated. If this line is missing, the file was cut short.
+END OF DIGEST: 71 items shown of 162 in the window, from 41 of 41 switched-on sources. 61 already shown by an earlier digest were not repeated. If this line is missing, the file was cut short.

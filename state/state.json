@@ -52,7 +52,7 @@
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-30",
-  "mark": "0266023313c73813",
+  "mark": "e1fbe23f8b5d8b43",
   "unchanged_days": 0
  },
  "deepmind": {
@@ -104,11 +104,11 @@
   "unchanged_days": 0
  },
  "hn_front": {
-  "count": 16,
+  "count": 17,
   "drop_days": 0,
   "fail_days": 0,
   "last_ok": "2026-12-30",
-  "mark": "33b653ab1e7c41f2",
+  "mark": "a2accaf911e1fc48",
   "unchanged_days": 0
  },
  "hn_pi": {
