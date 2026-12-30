@@ -399,7 +399,7 @@ NEWS_SOURCES = [
     ("wired_ai", "WIRED", "ai", "press", parse_rss, 3, 7, "https://www.wired.com/feed/tag/ai/latest/rss"),
     ("ieee_ai", "IEEE Spectrum", "ai", "press", parse_rss, 5, 14,
      "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss"),
-    ("import_ai", "Import AI newsletter (Jack Clark)", "ai", "press", parse_rss, 3, 21, "https://jack-clark.net/feed/"),
+    ("import_ai", "Import AI newsletter (Jack Clark)", "ai", "press", parse_rss, 3, 45, "https://jack-clark.net/feed/"),
     ("simonw", "Simon Willison's blog", "mixed", "press", parse_rss, 10, 10, "https://simonwillison.net/atom/everything/"),
     ("techmeme", "Techmeme", "mixed", "signal", parse_techmeme, 5, 3, "https://www.techmeme.com/feed.xml"),
     ("hn_front", "Hacker News front page, 100 points or more", "mixed", "signal", parse_hn, 3, 3,

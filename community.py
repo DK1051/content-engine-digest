@@ -94,7 +94,8 @@ def parse_hn(text):
         points, comments = whole(h.get("points")), whole(h.get("num_comments"))
         return {"date": datetime.fromtimestamp(int(h["created_at_i"]), UTC), "title": str(h.get("title") or "").strip(),
                 "link": thread, "article": https_or_blank(h.get("url")),
-                "size": f"{points} points, {comments} comments", "weight": points + 2 * comments}
+                "size": f"{points} points, {comments} comments", "weight": points + 2 * comments,
+                "points": points, "comments": comments}
     return core.each(json.loads(text)["hits"], build)
 
 
@@ -105,7 +106,8 @@ def parse_lobsters(text):
         return {"date": core.parse_date(s.get("created_at")), "title": str(s.get("title") or "").strip(),
                 "link": https_or_blank(s.get("comments_url")) or f'https://lobste.rs/s/{s["short_id"]}',
                 "article": https_or_blank(s.get("url")),
-                "size": f"{score} points, {comments} comments", "weight": score + 2 * comments}
+                "size": f"{score} points, {comments} comments", "weight": score + 2 * comments,
+                "points": score, "comments": comments}
     data = json.loads(text)
     if not isinstance(data, list):
         raise ValueError("the answer was not a list of stories")
@@ -123,7 +125,8 @@ def parse_stackexchange(text):
         return {"date": datetime.fromtimestamp(int(q["creation_date"]), UTC),
                 "title": html.unescape(str(q.get("title") or "")).strip(), "link": https_or_blank(q.get("link")),
                 "article": "", "size": f"{score} votes, {answers} answers, {views} views",
-                "weight": 5 * score + 3 * answers + views // 100}
+                "weight": 5 * score + 3 * answers + views // 100,
+                "points": score, "comments": answers}
     note = ""
     if isinstance(data.get("quota_remaining"), int) and isinstance(data.get("quota_max"), int):
         note = f'{data["quota_remaining"]} of {data["quota_max"]} requests left today for this address'
@@ -137,7 +140,8 @@ def parse_devto(text):
         comments = whole(a.get("comments_count"))
         return {"date": core.parse_date(a.get("published_at")), "title": str(a.get("title") or "").strip(),
                 "link": https_or_blank(a.get("url")), "article": "",
-                "size": f"{likes} reactions, {comments} comments", "weight": likes + 3 * comments}
+                "size": f"{likes} reactions, {comments} comments", "weight": likes + 3 * comments,
+                "points": likes, "comments": comments}
     data = json.loads(text)
     if not isinstance(data, list):
         raise ValueError("the answer was not a list of articles")
@@ -167,7 +171,8 @@ def parse_hf_papers(text):
         return {"date": core.parse_date(row.get("publishedAt") or paper.get("publishedAt")),
                 "title": " ".join(str(row.get("title") or paper.get("title") or "").split()),
                 "link": "https://huggingface.co/papers/" + number, "article": "https://arxiv.org/abs/" + number,
-                "size": f"{votes} upvotes, {comments} comments", "weight": votes + 2 * comments}
+                "size": f"{votes} upvotes, {comments} comments", "weight": votes + 2 * comments,
+                "points": votes, "comments": comments}
     data = json.loads(text)
     if not isinstance(data, list):
         raise ValueError("the answer was not a list of papers")
@@ -381,7 +386,7 @@ def choose(results, seen, today):
     Returns (sections, marks, stats). marks are the items actually shown, to be remembered."""
     pool = {(s, k): [] for s, _ in SUBJECTS for k, _ in KINDS}
     by_thread, by_article = {}, {}
-    stats = {"held_back": 0, "off_subject": 0, "cut": 0, "shown": 0, "per_source": {}, "per_platform": {}}
+    stats = {"held_back": 0, "off_subject": 0, "cut": 0, "shown": 0, "per_source": {}, "per_platform": {}, "rows": []}
     for r in results:
         count = stats["per_source"].setdefault(r["id"], {"on": 0, "new": 0, "shown": 0})
         if r["status"] not in ("OK", "STALE"):
@@ -401,6 +406,7 @@ def choose(results, seen, today):
                 place["top"] = item
             entry = dict(item, key=key, subject=subject, kind=r["kind"], platform=r["platform"], source=r["id"], also=[])
             by_thread[key] = entry
+            stats["rows"].append(entry)
             if seen.get(key, today) != today:
                 stats["held_back"] += 1
                 continue
@@ -445,6 +451,22 @@ def pick(entries, cap, per_site=2):
         if id(e) not in taken:
             chosen.append(e)
     return sorted(chosen, key=rank)
+
+
+def data_file(now, rows):
+    """The same items as plain numbers, for a script that ranks them by speed. Every on-subject item of this run
+    is here, shown or not. No author field. Two files read some hours apart give real growth per hour."""
+    out = []
+    for e in rows:
+        posted = e.get("date")
+        out.append({"site": e["platform"], "source": e["source"], "kind": e["kind"], "subject": e["subject"],
+                    "title": core.clean(e["title"], 200), "link": core.safe_link(e["link"]),
+                    "points_at": core.safe_link(e["article"]) if e.get("article") else "",
+                    "points": whole(e.get("points")), "comments": whole(e.get("comments")),
+                    "posted": posted.strftime("%Y-%m-%dT%H:%M:%SZ") if posted else "",
+                    "age_hours": round(max(0.0, (now - posted).total_seconds() / 3600), 2) if posted else None})
+    return json.dumps({"read_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "version": VERSION, "items": out},
+                      indent=0, ensure_ascii=False, sort_keys=True)
 
 
 def item_line(entry):
@@ -566,6 +588,7 @@ def run(out, contact, now, offline_dir=None, ca_file=None, quiet=False, all_on=F
     folder = "community-test" if offline_dir else "community"     # a test run never overwrites a real file
     for name in (f"{day}.md", "latest.md"):
         core.write_atomic(os.path.join(out, folder, name), text)
+    core.write_atomic(os.path.join(out, folder, "data.json"), data_file(now, stats["rows"]))
     memory["seen"].update({k: v for k, v in marks.items() if k not in memory["seen"]})
     core.write_atomic(memory_path, json.dumps(memory, indent=0, sort_keys=True))
     if not quiet:
@@ -807,6 +830,15 @@ def selftest():
               "| Hacker News | 1 | 2 | 6 |" in text and "| arXiv | 0 | 0 | 25 |" in text)
         check("full run: Stack Exchange's quota shows in the source table", "290 of 300 requests left today" in text)
         check("full run: no author field is copied", "submitter" not in text and "@" not in text)
+        data = json.load(open(os.path.join(tmp, "community-test", "data.json"), encoding="utf-8"))
+        hot = [i for i in data["items"] if i["link"].endswith("id=103")]
+        check("data file: every on-subject item is listed once with its numbers and its age in hours",
+              data["read_at"] == "2099-03-10T12:00:00Z" and len(data["items"]) > 40
+              and len({i["link"] for i in data["items"]}) == len(data["items"]))
+        check("data file: points, comments and age are plain numbers and there is no author field",
+              len(hot) == 1 and hot[0]["points"] == 250 and hot[0]["comments"] == 90 and hot[0]["age_hours"] == 6.0
+              and set(hot[0]) == {"site", "source", "kind", "subject", "title", "link", "points_at", "points",
+                                  "comments", "posted", "age_hours"})
         shown_first = stats["shown"]
         code2, text2, stats2, _ = run(tmp, "", now, fx, quiet=True, all_on=True)
         check("second run the same day shows the same items again", code2 == 0 and stats2["shown"] == shown_first and stats2["held_back"] == 0)
