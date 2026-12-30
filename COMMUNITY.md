@@ -30,6 +30,13 @@ accounts to follow or reply to. Keeping records on individual people is a decisi
 
 The collector makes 11 requests a run, one per source, with a three second pause between two requests to the same site.
 
+## Tested on 30 December 2026, readable with no key, not built yet
+
+| Site | What the test showed | What is missing |
+|---|---|---|
+| Bluesky, ready-made feeds | Its public interface listed feeds for "infosec" and "cybersecurity" and returned 30 posts for a feed, with likes, reposts, replies and time, with no login | A choice of feeds. In the test the 30 newest posts of the two feeds had at most 2 likes each, so traction there was low |
+| GeekNews (news.hada.io, Korean) | Its feed returned 20 entries. Its robots.txt allows the front page and the feed to programs | The feed has no points, so ranking needs the front page. Kept for the later Korean account |
+
 ## Built and tested, but switched off
 
 | Site | Why |
@@ -44,8 +51,8 @@ Any key is typed by the owner into Settings > Secrets and variables > Actions. I
 | Site | What the site requires | What the owner would have to provide | Cost as read |
 |---|---|---|---|
 | X | Its paid interface only | Paid credit on the X developer account. The search is already built in `collect.py` and is off | Pay per use |
-| Reddit | "You must request access and get explicit approval before accessing any Reddit data through our API." Reading pages without the interface is covered by the same policy | A Reddit account, a registered app, and Reddit's approval for this use. Reported: registration of existing apps closes 12 January 2027 | Not confirmed |
-| Bluesky | Searching posts is refused without a login | A Bluesky account and an "app password" (a separate, limited password made in its settings) | Free |
+| Reddit | "You must request access and get explicit approval before accessing any Reddit data through our API." Reading pages without the interface is covered by the same policy. A report of 26 December 2026, citing Reddit's own change notes, says Reddit stopped taking new requests for public access on 31 October 2026 | Nothing the owner can set up today, as reported. Only a contract with Reddit | Not published |
+| Bluesky, searching posts by keyword | Refused without a login. Tested on 30 December 2026: the answer was 403 | A Bluesky account and an "app password" (a separate, limited password made in its settings) | Free |
 | YouTube | A key for its data interface | A Google account, a Google Cloud project and an API key, and acceptance of Google's API terms | Free up to 10,000 units a day |
 | Threads | Keyword search only for approved apps | A Meta developer app and Meta's approval after review. Without approval an app can search only its own posts | Free as read |
 
