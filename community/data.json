@@ -1,7 +1,7 @@
 {
 "items": [
 {
-"age_hours": 6.12,
+"age_hours": 6.17,
 "comments": 36,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51109643",
@@ -14,7 +14,7 @@
 "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic"
 },
 {
-"age_hours": 7.81,
+"age_hours": 7.85,
 "comments": 135,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51108165",
@@ -27,7 +27,7 @@
 "title": "Ask HN: What is the end game of AI?"
 },
 {
-"age_hours": 12.33,
+"age_hours": 12.38,
 "comments": 64,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51104172",
@@ -40,7 +40,7 @@
 "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?"
 },
 {
-"age_hours": 16.97,
+"age_hours": 17.01,
 "comments": 18,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51101377",
@@ -53,7 +53,7 @@
 "title": "Ask HN: Help Me Switch from Claude"
 },
 {
-"age_hours": 19.51,
+"age_hours": 19.55,
 "comments": 39,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51100230",
@@ -66,7 +66,7 @@
 "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?"
 },
 {
-"age_hours": 24.07,
+"age_hours": 24.11,
 "comments": 13,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51098158",
@@ -79,7 +79,7 @@
 "title": "Ask HN: Is the anti-Anthropic sentiment manufactured?"
 },
 {
-"age_hours": 34.31,
+"age_hours": 34.35,
 "comments": 43,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51089986",
@@ -92,7 +92,7 @@
 "title": "Doomerism is more exhausting than AI"
 },
 {
-"age_hours": 34.37,
+"age_hours": 34.41,
 "comments": 3,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51089923",
@@ -105,7 +105,7 @@
 "title": "Erie Insurance Cyberattack"
 },
 {
-"age_hours": 45.37,
+"age_hours": 45.41,
 "comments": 31,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51082303",
@@ -118,7 +118,7 @@
 "title": "Ask HN: What does AI 2.0 look like?"
 },
 {
-"age_hours": 48.18,
+"age_hours": 48.23,
 "comments": 118,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51080871",
@@ -131,7 +131,7 @@
 "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude"
 },
 {
-"age_hours": 55.75,
+"age_hours": 55.79,
 "comments": 26,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51076993",
@@ -144,7 +144,7 @@
 "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?"
 },
 {
-"age_hours": 64.71,
+"age_hours": 64.76,
 "comments": 10,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51072284",
@@ -157,7 +157,7 @@
 "title": "Ask HN: Do you have a favorite AI model for programming? Why?"
 },
 {
-"age_hours": 71.99,
+"age_hours": 72.04,
 "comments": 91,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51069669",
@@ -170,7 +170,7 @@
 "title": "Ask HN: How Would AI Smell?"
 },
 {
-"age_hours": 78.57,
+"age_hours": 78.61,
 "comments": 59,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51066065",
@@ -183,7 +183,7 @@
 "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?"
 },
 {
-"age_hours": 81.4,
+"age_hours": 81.45,
 "comments": 395,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51063812",
@@ -196,7 +196,7 @@
 "title": "Ask HN: How are you hoping to build a business in the AI era?"
 },
 {
-"age_hours": 83.36,
+"age_hours": 83.4,
 "comments": 9,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51062079",
@@ -209,7 +209,7 @@
 "title": "Attack yourself using DeepSeek API"
 },
 {
-"age_hours": 85.17,
+"age_hours": 85.22,
 "comments": 115,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51060903",
@@ -222,7 +222,7 @@
 "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\""
 },
 {
-"age_hours": 95.09,
+"age_hours": 95.13,
 "comments": 1,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51057123",
@@ -235,7 +235,7 @@
 "title": "Ask HN: Do you believe Anthropic is honoring opt-outs?"
 },
 {
-"age_hours": 97.87,
+"age_hours": 97.92,
 "comments": 50,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51055881",
@@ -248,7 +248,7 @@
 "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit"
 },
 {
-"age_hours": 103.09,
+"age_hours": 103.14,
 "comments": 33,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51053043",
@@ -261,7 +261,7 @@
 "title": "Ask HN: How to use left over tokens of LLM subscriptions"
 },
 {
-"age_hours": 104.62,
+"age_hours": 104.66,
 "comments": 7,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51052163",
@@ -274,7 +274,7 @@
 "title": "AI is accelerating cyberattacks. The playbook looks familiar"
 },
 {
-"age_hours": 106.03,
+"age_hours": 106.08,
 "comments": 9,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51051232",
@@ -287,7 +287,7 @@
 "title": "Ask HN: What would make you participate in an AI-at-home?"
 },
 {
-"age_hours": 107.23,
+"age_hours": 107.27,
 "comments": 248,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51050528",
@@ -300,7 +300,7 @@
 "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
 },
 {
-"age_hours": 107.47,
+"age_hours": 107.52,
 "comments": 104,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51050386",
@@ -313,7 +313,7 @@
 "title": "Ask HN: Cyberattacks and data breaches – what do you do?"
 },
 {
-"age_hours": 108.69,
+"age_hours": 108.73,
 "comments": 40,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51049713",
@@ -326,7 +326,7 @@
 "title": "Ask HN: What's up with all the AI hate?"
 },
 {
-"age_hours": 130.82,
+"age_hours": 130.87,
 "comments": 134,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51039208",
@@ -339,7 +339,7 @@
 "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?"
 },
 {
-"age_hours": 150.4,
+"age_hours": 150.45,
 "comments": 14,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51028412",
@@ -352,7 +352,7 @@
 "title": "Tell HN: You can't use Claude to improve your SaaS security"
 },
 {
-"age_hours": 150.87,
+"age_hours": 150.91,
 "comments": 50,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51028081",
@@ -365,7 +365,7 @@
 "title": "Ask HN: How are you staying sane with Agentic coding?"
 },
 {
-"age_hours": 151.36,
+"age_hours": 151.41,
 "comments": 234,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51027707",
@@ -378,7 +378,7 @@
 "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak"
 },
 {
-"age_hours": 154.51,
+"age_hours": 154.56,
 "comments": 94,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51025085",
@@ -391,7 +391,7 @@
 "title": "OpenAI also becomes unusable – what next?"
 },
 {
-"age_hours": 154.58,
+"age_hours": 154.62,
 "comments": 370,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51025030",
@@ -404,7 +404,7 @@
 "title": "Tell HN: Anthropic doesn't need you forever"
 },
 {
-"age_hours": 159.31,
+"age_hours": 159.35,
 "comments": 132,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51021542",
@@ -417,7 +417,7 @@
 "title": "Ask HN: What is your experience with DeepSeek harness?"
 },
 {
-"age_hours": 161.84,
+"age_hours": 161.88,
 "comments": 444,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51020354",
@@ -430,7 +430,7 @@
 "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?"
 },
 {
-"age_hours": 162.68,
+"age_hours": 162.73,
 "comments": 750,
 "kind": "ask",
 "link": "https://news.ycombinator.com/item?id=51019938",
@@ -443,7 +443,7 @@
 "title": "Tell HN: Claude is stopping my everything"
 },
 {
-"age_hours": 15.29,
+"age_hours": 15.34,
 "comments": 8,
 "kind": "build",
 "link": "https://news.ycombinator.com/item?id=51102137",
@@ -456,7 +456,7 @@
 "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
 },
 {
-"age_hours": 105.0,
+"age_hours": 105.04,
 "comments": 16,
 "kind": "build",
 "link": "https://news.ycombinator.com/item?id=51051890",
@@ -469,7 +469,7 @@
 "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector"
 },
 {
-"age_hours": 105.74,
+"age_hours": 105.78,
 "comments": 14,
 "kind": "build",
 "link": "https://news.ycombinator.com/item?id=51051388",
@@ -482,7 +482,7 @@
 "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP"
 },
 {
-"age_hours": 106.55,
+"age_hours": 106.59,
 "comments": 8,
 "kind": "build",
 "link": "https://news.ycombinator.com/item?id=51050915",
@@ -495,7 +495,7 @@
 "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel"
 },
 {
-"age_hours": 153.02,
+"age_hours": 153.07,
 "comments": 247,
 "kind": "build",
 "link": "https://news.ycombinator.com/item?id=51026332",
@@ -508,7 +508,7 @@
 "title": "Show HN: Tracking HN sentiment on AI labs and their models"
 },
 {
-"age_hours": 157.08,
+"age_hours": 157.12,
 "comments": 109,
 "kind": "build",
 "link": "https://news.ycombinator.com/item?id=51022963",
@@ -521,11 +521,11 @@
 "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"
 },
 {
-"age_hours": 1.64,
-"comments": 72,
+"age_hours": 1.69,
+"comments": 74,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51112813",
-"points": 79,
+"points": 82,
 "points_at": "",
 "posted": "2026-12-30T01:09:28Z",
 "site": "Hacker News",
@@ -534,7 +534,7 @@
 "title": "ChatGPT is not your friend"
 },
 {
-"age_hours": 6.0,
+"age_hours": 6.05,
 "comments": 27,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51109732",
@@ -547,7 +547,7 @@
 "title": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant"
 },
 {
-"age_hours": 6.02,
+"age_hours": 6.06,
 "comments": 22,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51109718",
@@ -560,11 +560,11 @@
 "title": "Trust in Claude Is Eroding"
 },
 {
-"age_hours": 6.78,
-"comments": 312,
+"age_hours": 6.82,
+"comments": 313,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51109070",
-"points": 784,
+"points": 786,
 "points_at": "https://wakefield.co/research/glibc-local-privilege-escalation",
 "posted": "2026-12-29T20:01:30Z",
 "site": "Hacker News",
@@ -573,7 +573,7 @@
 "title": "A 26-year-old glibc bug that gives you root without a password"
 },
 {
-"age_hours": 7.57,
+"age_hours": 7.61,
 "comments": 77,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51108394",
@@ -586,7 +586,7 @@
 "title": "We have forgotten that privacy is a means, not a goal [video]"
 },
 {
-"age_hours": 7.76,
+"age_hours": 7.81,
 "comments": 20,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51108219",
@@ -599,7 +599,7 @@
 "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag"
 },
 {
-"age_hours": 8.13,
+"age_hours": 8.17,
 "comments": 15,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51107919",
@@ -612,8 +612,8 @@
 "title": "Cybersecurity's Holiday from Hell"
 },
 {
-"age_hours": 8.22,
-"comments": 286,
+"age_hours": 8.26,
+"comments": 287,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51107845",
 "points": 643,
@@ -625,7 +625,7 @@
 "title": "Why Anthropic is a bad company"
 },
 {
-"age_hours": 10.2,
+"age_hours": 10.25,
 "comments": 0,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51106096",
@@ -638,7 +638,7 @@
 "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
 },
 {
-"age_hours": 10.29,
+"age_hours": 10.34,
 "comments": 27,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51106023",
@@ -651,7 +651,7 @@
 "title": "Small, quirky, needy: building language models from scratch [video]"
 },
 {
-"age_hours": 10.66,
+"age_hours": 10.7,
 "comments": 17,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51105698",
@@ -664,7 +664,7 @@
 "title": "Anthropic ignores training opt-out if your account is flagged for safety review"
 },
 {
-"age_hours": 11.49,
+"age_hours": 11.53,
 "comments": 27,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51104907",
@@ -677,7 +677,7 @@
 "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?"
 },
 {
-"age_hours": 12.35,
+"age_hours": 12.4,
 "comments": 408,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51104148",
@@ -690,7 +690,7 @@
 "title": "I'm starting to feel like I need a lawyer present when talking to Claude"
 },
 {
-"age_hours": 15.17,
+"age_hours": 15.22,
 "comments": 395,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51102198",
@@ -703,7 +703,7 @@
 "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of"
 },
 {
-"age_hours": 15.59,
+"age_hours": 15.63,
 "comments": 254,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51101985",
@@ -716,11 +716,11 @@
 "title": "Anthropic removes Claude feature that silently scanned your devices"
 },
 {
-"age_hours": 15.97,
+"age_hours": 16.01,
 "comments": 47,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51101800",
-"points": 191,
+"points": 192,
 "points_at": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
 "posted": "2026-12-29T10:49:54Z",
 "site": "Hacker News",
@@ -729,7 +729,7 @@
 "title": "Anthropic has lost the plot"
 },
 {
-"age_hours": 16.11,
+"age_hours": 16.16,
 "comments": 114,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51101734",
@@ -742,7 +742,7 @@
 "title": "UK jobs being 'devoured' by AI"
 },
 {
-"age_hours": 21.01,
+"age_hours": 21.05,
 "comments": 81,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51099528",
@@ -755,7 +755,7 @@
 "title": "AI is making everything sound the same"
 },
 {
-"age_hours": 21.75,
+"age_hours": 21.79,
 "comments": 1,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51099141",
@@ -768,7 +768,7 @@
 "title": "Anthropic under fire for hoovering up metadata on Claude users"
 },
 {
-"age_hours": 22.58,
+"age_hours": 22.62,
 "comments": 234,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51098769",
@@ -781,7 +781,7 @@
 "title": "Every \"rogue AI\" incident was prompted to go rogue"
 },
 {
-"age_hours": 25.49,
+"age_hours": 25.53,
 "comments": 761,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51097445",
@@ -794,7 +794,7 @@
 "title": "Removing a fraud prevention test from Claude"
 },
 {
-"age_hours": 25.7,
+"age_hours": 25.75,
 "comments": 48,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51097345",
@@ -807,7 +807,7 @@
 "title": "Springer Nature websites offline for days after cyberattack"
 },
 {
-"age_hours": 27.16,
+"age_hours": 27.2,
 "comments": 2,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51096430",
@@ -820,7 +820,7 @@
 "title": "American companies must protect 'open-weight' AI from regulatory capture"
 },
 {
-"age_hours": 30.14,
+"age_hours": 30.18,
 "comments": 116,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51093899",
@@ -833,7 +833,7 @@
 "title": "Fraude – Anthropic Wall of Shame"
 },
 {
-"age_hours": 30.19,
+"age_hours": 30.23,
 "comments": 384,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51093851",
@@ -846,7 +846,7 @@
 "title": "Check if Claude Desktop's hidden device check ran on your computer"
 },
 {
-"age_hours": 30.54,
+"age_hours": 30.59,
 "comments": 1,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51093486",
@@ -859,7 +859,7 @@
 "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI"
 },
 {
-"age_hours": 30.94,
+"age_hours": 30.98,
 "comments": 414,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51093131",
@@ -872,7 +872,7 @@
 "title": "The Mind of a DeepSeek Engineer"
 },
 {
-"age_hours": 31.94,
+"age_hours": 31.99,
 "comments": 14,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51092266",
@@ -885,7 +885,7 @@
 "title": "Claude Desktop ran hidden system checks on users' PCs"
 },
 {
-"age_hours": 32.33,
+"age_hours": 32.38,
 "comments": 12,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51091911",
@@ -898,7 +898,7 @@
 "title": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks"
 },
 {
-"age_hours": 32.7,
+"age_hours": 32.74,
 "comments": 27,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51091536",
@@ -911,7 +911,7 @@
 "title": "Mistral AI discloses breach, asks users to rotate credentials"
 },
 {
-"age_hours": 33.79,
+"age_hours": 33.83,
 "comments": 187,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51090466",
@@ -924,7 +924,7 @@
 "title": "Major breach of Ansible's official registry"
 },
 {
-"age_hours": 35.86,
+"age_hours": 35.9,
 "comments": 1,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51088569",
@@ -937,7 +937,7 @@
 "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]"
 },
 {
-"age_hours": 37.38,
+"age_hours": 37.43,
 "comments": 60,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51087197",
@@ -950,7 +950,7 @@
 "title": "AI will go down as the worst invention by humankind"
 },
 {
-"age_hours": 37.68,
+"age_hours": 37.73,
 "comments": 130,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51086990",
@@ -963,7 +963,7 @@
 "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal"
 },
 {
-"age_hours": 38.08,
+"age_hours": 38.12,
 "comments": 49,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51086720",
@@ -976,7 +976,7 @@
 "title": "FastAPI now supports MCP (powered by FastMCP)"
 },
 {
-"age_hours": 38.14,
+"age_hours": 38.18,
 "comments": 181,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51086663",
@@ -989,7 +989,7 @@
 "title": "SomebodyGPT – Humans Replace AI"
 },
 {
-"age_hours": 38.2,
+"age_hours": 38.24,
 "comments": 591,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51086611",
@@ -1002,7 +1002,7 @@
 "title": "Anthropic is stealing researchers' work and banning their accounts?"
 },
 {
-"age_hours": 46.84,
+"age_hours": 46.88,
 "comments": 72,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51081568",
@@ -1015,7 +1015,7 @@
 "title": "Time for Anthropic to Build the Tower"
 },
 {
-"age_hours": 46.86,
+"age_hours": 46.9,
 "comments": 35,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51081563",
@@ -1028,7 +1028,7 @@
 "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer"
 },
 {
-"age_hours": 47.03,
+"age_hours": 47.07,
 "comments": 5,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51081490",
@@ -1041,7 +1041,7 @@
 "title": "Microsoft CEO admits he's not convinced AI is improving people's lives"
 },
 {
-"age_hours": 47.04,
+"age_hours": 47.09,
 "comments": 27,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51081476",
@@ -1054,7 +1054,7 @@
 "title": "University of Arizona Systems Down After Cybersecurity Incident"
 },
 {
-"age_hours": 47.8,
+"age_hours": 47.84,
 "comments": 10,
 "kind": "talk",
 "link": "https://news.ycombinator.com/item?id=51081082",
@@ -1067,7 +1067,7 @@
 "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch"
 },
 {
-"age_hours": 142.44,
+"age_hours": 142.48,
 "comments": 1,
 "kind": "ask",
 "link": "https://security.stackexchange.com/questions/289541/pbkdf2-sha256-250k-iterations-native-webcrypto-vs-wasm-argon2id-for-ephemera",
@@ -1080,7 +1080,7 @@
 "title": "PBKDF2-SHA256 (250k iterations, native WebCrypto) vs. WASM Argon2id for ephemeral one-time browser credential handoffs?"
 },
 {
-"age_hours": 84.48,
+"age_hours": 84.52,
 "comments": 3,
 "kind": "ask",
 "link": "https://security.stackexchange.com/questions/289546/is-windows-dpapi-machine-scope-a-reliable-place-to-keep-a-password-pepper-on-a",
@@ -1093,7 +1093,7 @@
 "title": "Is Windows DPAPI (machine scope) a reliable place to keep a password pepper on a server?"
 },
 {
-"age_hours": 149.51,
+"age_hours": 149.56,
 "comments": 0,
 "kind": "ask",
 "link": "https://security.stackexchange.com/questions/289540/structural-patterns-in-secondary-encryption-envelopes-within-electron-safestorag",
@@ -1106,7 +1106,7 @@
 "title": "Structural patterns in secondary encryption envelopes within Electron safeStorage payloads"
 },
 {
-"age_hours": 214.17,
+"age_hours": 214.21,
 "comments": 0,
 "kind": "ask",
 "link": "https://security.stackexchange.com/questions/289536/how-to-run-native-c-exploit-code-from-flutter",
@@ -1119,7 +1119,7 @@
 "title": "How to run native c exploit code from flutter"
 },
 {
-"age_hours": 181.94,
+"age_hours": 181.98,
 "comments": 0,
 "kind": "ask",
 "link": "https://security.stackexchange.com/questions/289537/how-would-you-restrict-a-table-qr-ordering-page-to-people-physically-in-the-venu",
@@ -1132,7 +1132,7 @@
 "title": "How would you restrict a table QR ordering page to people physically in the venue, with zero extra steps?"
 },
 {
-"age_hours": 133.97,
+"age_hours": 134.02,
 "comments": 1,
 "kind": "ask",
 "link": "https://security.stackexchange.com/questions/289542/can-windows-maintain-default-deny-process-launch-protection-independently-of-a-t",
@@ -1145,7 +1145,7 @@
 "title": "Can Windows maintain default-deny process launch protection independently of a trusted launcher service?"
 },
 {
-"age_hours": 334.83,
+"age_hours": 334.87,
 "comments": 1,
 "kind": "ask",
 "link": "https://security.stackexchange.com/questions/289524/why-is-cybersecurity-important-for-everyday-computer-users",
@@ -1158,7 +1158,7 @@
 "title": "Why is cybersecurity important for everyday computer users?"
 },
 {
-"age_hours": 305.64,
+"age_hours": 305.68,
 "comments": 0,
 "kind": "ask",
 "link": "https://security.stackexchange.com/questions/289528/deauth-attack-optimal-physical-distance",
@@ -1171,7 +1171,7 @@
 "title": "Deauth attack optimal physical distance"
 },
 {
-"age_hours": 301.96,
+"age_hours": 302.0,
 "comments": 0,
 "kind": "ask",
 "link": "https://security.stackexchange.com/questions/289529/best-approach-for-long-term-rtc-drift-compensation-without-an-external-time-refe",
@@ -1184,7 +1184,7 @@
 "title": "Best approach for long-term RTC drift compensation without an external time reference?"
 },
 {
-"age_hours": 242.83,
+"age_hours": 242.87,
 "comments": 2,
 "kind": "ask",
 "link": "https://ai.stackexchange.com/questions/51905/sigmoid-vs-tanh-in-gans",
@@ -1197,7 +1197,7 @@
 "title": "Sigmoid vs Tanh in GANs"
 },
 {
-"age_hours": 718.74,
+"age_hours": 718.79,
 "comments": 4,
 "kind": "ask",
 "link": "https://ai.stackexchange.com/questions/50879/what-does-it-mean-when-validation-loss-starts-rising-while-training-loss-keeps-f",
@@ -1210,7 +1210,7 @@
 "title": "What does it mean when validation loss starts rising while training loss keeps falling?"
 },
 {
-"age_hours": 93.97,
+"age_hours": 94.02,
 "comments": 1,
 "kind": "ask",
 "link": "https://ai.stackexchange.com/questions/51919/can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-model-fam",
@@ -1223,7 +1223,7 @@
 "title": "Can the token count reported by an LLM API reveal which tokenizer (and model family) it uses?"
 },
 {
-"age_hours": 598.41,
+"age_hours": 598.45,
 "comments": 2,
 "kind": "ask",
 "link": "https://ai.stackexchange.com/questions/50887/is-there-a-way-to-prune-multi-language-llms-to-support-only-a-small-subset-of-th",
@@ -1236,7 +1236,7 @@
 "title": "Is there a way to prune multi-language LLMs to support only a small subset of the total training dataset's languages?"
 },
 {
-"age_hours": 531.42,
+"age_hours": 531.46,
 "comments": 1,
 "kind": "ask",
 "link": "https://ai.stackexchange.com/questions/50890/why-is-gpu-used-over-tpu",
@@ -1249,7 +1249,7 @@
 "title": "Why is GPU used over TPU"
 },
 {
-"age_hours": 465.79,
+"age_hours": 465.83,
 "comments": 2,
 "kind": "ask",
 "link": "https://ai.stackexchange.com/questions/51896/what-do-the-source-and-target-training-data-sets-for-code-completion-models-look",
@@ -1262,7 +1262,7 @@
 "title": "What do the source and target training data sets for code completion models look like?"
 },
 {
-"age_hours": 369.13,
+"age_hours": 369.17,
 "comments": 1,
 "kind": "ask",
 "link": "https://ai.stackexchange.com/questions/51902/how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-differen",
@@ -1275,7 +1275,7 @@
 "title": "How can a GNN learn a shared semantic representation of programs across different abstraction levels?"
 },
 {
-"age_hours": 187.73,
+"age_hours": 187.77,
 "comments": 1,
 "kind": "ask",
 "link": "https://ai.stackexchange.com/questions/51910/software-systems-for-simulating-sets-of-people-interacting-under-any-designed-sy",
@@ -1288,7 +1288,7 @@
 "title": "Software systems for simulating sets of people interacting under any designed system of laws"
 },
 {
-"age_hours": 152.31,
+"age_hours": 152.35,
 "comments": 1,
 "kind": "ask",
 "link": "https://ai.stackexchange.com/questions/51914/can-artificial-neural-networks-anns-perform-induction-in-the-philosophical-ep",
@@ -1301,7 +1301,7 @@
 "title": "Can artificial neural networks (ANNs) perform induction (in the philosophical/epistemological sense of the term)?"
 },
 {
-"age_hours": 76.18,
+"age_hours": 76.23,
 "comments": 0,
 "kind": "ask",
 "link": "https://ai.stackexchange.com/questions/51920/is-generalizable-prompt-optimization-possible-without-relying-on-another-llm",
@@ -1314,7 +1314,7 @@
 "title": "Is generalizable prompt optimization possible without relying on another LLM?"
 },
 {
-"age_hours": 622.59,
+"age_hours": 622.63,
 "comments": 0,
 "kind": "ask",
 "link": "https://ai.stackexchange.com/questions/50886/what-framework-should-ai-be-based-on",
@@ -1327,7 +1327,7 @@
 "title": "What framework should AI be based on?"
 },
 {
-"age_hours": 515.06,
+"age_hours": 515.11,
 "comments": 2,
 "kind": "ask",
 "link": "https://ai.stackexchange.com/questions/50892/what-is-main-difference-between-vae-and-vanilla-autoencoder",
@@ -1340,7 +1340,7 @@
 "title": "What is main difference between VAE and Vanilla Autoencoder?"
 },
 {
-"age_hours": 321.59,
+"age_hours": 321.63,
 "comments": 0,
 "kind": "ask",
 "link": "https://ai.stackexchange.com/questions/51904/any-ai-that-can-reverse-engineer-file-rk3588-ddr-lp4-2112mhz-lp5-2400mhz-v1-24-b",
@@ -1353,7 +1353,7 @@
 "title": "any ai that can reverse engineer file rk3588_ddr_lp4_2112MHz_lp5_2400MHz_v1.24.bin?"
 },
 {
-"age_hours": 136.7,
+"age_hours": 136.75,
 "comments": 0,
 "kind": "ask",
 "link": "https://ai.stackexchange.com/questions/51915/how-can-i-ensure-llm-generated-answers-are-strictly-grounded-in-rag-source-docum",
@@ -1366,7 +1366,7 @@
 "title": "How can I ensure LLM-generated answers are strictly grounded in RAG source documents?"
 },
 {
-"age_hours": 630.6,
+"age_hours": 630.64,
 "comments": 0,
 "kind": "ask",
 "link": "https://genai.stackexchange.com/questions/3012/what-is-the-baseline-for-the-5-5%c3%97-or-more-usage-warning-on-claudes-max-effort",
@@ -1379,7 +1379,7 @@
 "title": "What is the baseline for the \"5.5× or more usage\" warning on Claude's Max effort setting?"
 },
 {
-"age_hours": 492.17,
+"age_hours": 492.21,
 "comments": 0,
 "kind": "ask",
 "link": "https://genai.stackexchange.com/questions/3013/how-to-mark-individual-prompt-messages-as-system-within-my-mcp-server",
@@ -1392,7 +1392,7 @@
 "title": "How to mark individual prompt messages as \"system\" within my MCP server"
 },
 {
-"age_hours": 206.38,
+"age_hours": 206.42,
 "comments": 0,
 "kind": "ask",
 "link": "https://genai.stackexchange.com/questions/3018/model-fine-tuning-strategies",
@@ -1405,7 +1405,7 @@
 "title": "Model Fine-Tuning Strategies"
 },
 {
-"age_hours": 47.8,
+"age_hours": 47.84,
 "comments": 0,
 "kind": "ask",
 "link": "https://genai.stackexchange.com/questions/3024/how-can-i-see-which-of-my-claude-conversations-were-flagged-and-retained-by-anth",
@@ -1418,7 +1418,7 @@
 "title": "How can I see which of my Claude conversations were flagged and retained by Anthropic?"
 },
 {
-"age_hours": 681.36,
+"age_hours": 681.4,
 "comments": 0,
 "kind": "ask",
 "link": "https://genai.stackexchange.com/questions/3011/does-hugging-face-always-use-the-same-model-in-an-empty-pipeline",
@@ -1431,7 +1431,7 @@
 "title": "Does Hugging Face always use the same model in an empty pipeline?"
 },
 {
-"age_hours": 271.27,
+"age_hours": 271.32,
 "comments": 0,
 "kind": "ask",
 "link": "https://genai.stackexchange.com/questions/3016/looking-for-a-review-on-abacus-ai",
@@ -1444,7 +1444,7 @@
 "title": "Looking for a review on Abacus.ai"
 },
 {
-"age_hours": 243.98,
+"age_hours": 244.02,
 "comments": 2,
 "kind": "ask",
 "link": "https://genai.stackexchange.com/questions/3017/tracking-which-models-have-guardrails-and-what-each-one-restricts-e-g-ai-rese",
@@ -1457,7 +1457,7 @@
 "title": "Tracking which models have guardrails and what each one restricts (e.g., AI research, biology queries)"
 },
 {
-"age_hours": 76.8,
+"age_hours": 76.84,
 "comments": 0,
 "kind": "ask",
 "link": "https://genai.stackexchange.com/questions/3023/which-medical-sources-can-i-point-a-genai-agent-to-without-getting-my-ip-address",
@@ -1470,7 +1470,7 @@
 "title": "Which medical sources can I point a GenAI agent to without getting my IP address blocked?"
 },
 {
-"age_hours": 716.23,
+"age_hours": 716.27,
 "comments": 1,
 "kind": "ask",
 "link": "https://genai.stackexchange.com/questions/3007/how-to-prevent-the-rise-of-the-machines",
@@ -1483,7 +1483,7 @@
 "title": "How to prevent the rise of the machines?"
 },
 {
-"age_hours": 414.8,
+"age_hours": 414.84,
 "comments": 0,
 "kind": "ask",
 "link": "https://genai.stackexchange.com/questions/3014/https-aistudio-google-com-suddenly-stopped-letting-me-chat",
@@ -1496,7 +1496,7 @@
 "title": "https://aistudio.google.com/ suddenly stopped letting me chat"
 },
 {
-"age_hours": 52.41,
+"age_hours": 52.45,
 "comments": 84,
 "kind": "talk",
 "link": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
@@ -1509,7 +1509,7 @@
 "title": "Over 400 comments fixed my AI audit record"
 },
 {
-"age_hours": 24.55,
+"age_hours": 24.6,
 "comments": 20,
 "kind": "talk",
 "link": "https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g",
@@ -1522,7 +1522,7 @@
 "title": "Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree"
 },
 {
-"age_hours": 89.5,
+"age_hours": 89.55,
 "comments": 15,
 "kind": "talk",
 "link": "https://dev.to/necoz/the-pillars-of-cryptographic-security-cm6",
@@ -1535,7 +1535,7 @@
 "title": "When Encryption Isn't Enough: The Pillars of Cryptographic Security"
 },
 {
-"age_hours": 111.8,
+"age_hours": 111.85,
 "comments": 3,
 "kind": "talk",
 "link": "https://dev.to/alexgeorgiev17/checking-which-debian-and-ubuntu-releases-got-the-anacron-backdoor-3hk",
@@ -1548,7 +1548,7 @@
 "title": "Checking which Debian and Ubuntu releases got the anacron backdoor"
 },
 {
-"age_hours": 115.74,
+"age_hours": 115.79,
 "comments": 46,
 "kind": "talk",
 "link": "https://dev.to/sora_uzu/your-rm-hook-for-claude-code-is-probably-blocking-git-commit-too-3l5h",
@@ -1561,7 +1561,7 @@
 "title": "Your rm Hook for Claude Code Is Probably Blocking git commit Too"
 },
 {
-"age_hours": 153.8,
+"age_hours": 153.85,
 "comments": 2,
 "kind": "talk",
 "link": "https://dev.to/axrisi/prompt-injection-in-ai-agents-pewdiepies-odysseus-rce-explained-4cpd",
@@ -1574,7 +1574,7 @@
 "title": "Prompt injection in AI agents: PewDiePie's Odysseus RCE explained"
 },
 {
-"age_hours": 107.8,
+"age_hours": 107.85,
 "comments": 2,
 "kind": "talk",
 "link": "https://dev.to/axrisi/debian-anacron-backdoor-cve-2026-159651-how-it-hid-for-a-year-56f4",
@@ -1587,7 +1587,7 @@
 "title": "Debian anacron backdoor (CVE-2026-159651): how it hid for a year"
 },
 {
-"age_hours": 11.05,
+"age_hours": 11.1,
 "comments": 1,
 "kind": "talk",
 "link": "https://dev.to/axrisi/ansible-galaxy-zero-day-breach-how-ansible-doc-leaked-prod-secrets-1apc",
@@ -1600,7 +1600,7 @@
 "title": "Ansible Galaxy zero-day breach: how ansible-doc leaked prod secrets"
 },
 {
-"age_hours": 55.3,
+"age_hours": 55.35,
 "comments": 0,
 "kind": "talk",
 "link": "https://dev.to/axrisi/gemini-carbon-cryptanalysis-safeguards-and-the-38-step-sha-512-attack-462i",
@@ -1613,7 +1613,7 @@
 "title": "Gemini Carbon cryptanalysis safeguards and the 38-step SHA-512 attack"
 },
 {
-"age_hours": 155.8,
+"age_hours": 155.85,
 "comments": 0,
 "kind": "talk",
 "link": "https://dev.to/devopsdaily/cisa-kev-in-numbers-1861-exploited-cves-who-and-how-fast-1e9",
@@ -1626,7 +1626,7 @@
 "title": "CISA KEV in Numbers: 1,861 Exploited CVEs, Who and How Fast"
 },
 {
-"age_hours": 30.05,
+"age_hours": 30.1,
 "comments": 0,
 "kind": "talk",
 "link": "https://dev.to/axrisi/claude-desktop-umber-finch-scanner-what-it-ran-and-what-stays-in-cli-h9h",
@@ -1639,7 +1639,7 @@
 "title": "Claude Desktop umber-finch scanner: what it ran and what stays in CLI"
 },
 {
-"age_hours": 137.86,
+"age_hours": 137.9,
 "comments": 12,
 "kind": "talk",
 "link": "https://dev.to/alexr/claude-code-email-leak-a-prompt-rule-is-not-a-privacy-boundary-118l",
@@ -1652,7 +1652,7 @@
 "title": "Claude Code email leak: a prompt rule is not a privacy boundary"
 },
 {
-"age_hours": 111.5,
+"age_hours": 111.54,
 "comments": 5,
 "kind": "talk",
 "link": "https://dev.to/highcenburg/what-do-you-use-for-password-management-bitwardens-broken-again-for-the-nth-time-i-need-recos-1dje",
@@ -1665,7 +1665,7 @@
 "title": "What do you use for password management? Bitwarden's broken again for the nth time. I need recos. I'm thinking proton pass but still undecided."
 },
 {
-"age_hours": 142.04,
+"age_hours": 142.09,
 "comments": 2,
 "kind": "talk",
 "link": "https://dev.to/divyesh5981/ai-found-85077-security-issues-in-open-source-why-are-humans-still-needed-45ik",
@@ -1678,7 +1678,7 @@
 "title": "AI Found 85,077 Security Issues in Open Source. Why Are Humans Still Needed?"
 },
 {
-"age_hours": 40.51,
+"age_hours": 40.55,
 "comments": 2,
 "kind": "talk",
 "link": "https://dev.to/ms_74/your-app-can-have-zero-vulnerabilities-and-still-get-breached-a-serious-security-warning-to-all-1907",
@@ -1691,7 +1691,7 @@
 "title": "Your app can have zero vulnerabilities and still get breached: a serious security warning to all organizations"
 },
 {
-"age_hours": 44.14,
+"age_hours": 44.18,
 "comments": 54,
 "kind": "talk",
 "link": "https://dev.to/katul1512/your-ai-agent-has-permission-to-act-but-who-gave-it-that-authority-3m41",
@@ -1704,7 +1704,7 @@
 "title": "Your AI Agent Has Permission to Act. But Who Gave It That Authority?"
 },
 {
-"age_hours": 134.7,
+"age_hours": 134.74,
 "comments": 0,
 "kind": "talk",
 "link": "https://dev.to/hr21don/the-year-in-breaches-major-cyber-incidents-through-2026-26ip",
@@ -1717,7 +1717,7 @@
 "title": "The Year in Breaches: Major Cyber Incidents Through 2026"
 },
 {
-"age_hours": 16.14,
+"age_hours": 16.19,
 "comments": 0,
 "kind": "talk",
 "link": "https://dev.to/zkasuran/a-cyber-alert-lands-do-you-reroute-the-truck-22mn",
@@ -1730,7 +1730,7 @@
 "title": "A cyber alert lands. Do you reroute the truck?"
 },
 {
-"age_hours": 26.38,
+"age_hours": 26.43,
 "comments": 2,
 "kind": "talk",
 "link": "https://dev.to/mazen_47/i-built-an-ai-security-analyst-on-an-old-phone-then-i-lied-to-it-43b1",
@@ -1743,7 +1743,7 @@
 "title": "I built an AI security analyst on an old phone. Then I lied to it."
 },
 {
-"age_hours": 79.87,
+"age_hours": 79.92,
 "comments": 1,
 "kind": "talk",
 "link": "https://dev.to/jeffy123zhu/4-regex-redaction-bypasses-that-leak-plaintext-secrets-into-production-logs-and-scanning-250-mb-5bcp",
@@ -1756,7 +1756,7 @@
 "title": "4 Regex Redaction Bypasses That Leak Plaintext Secrets into Production Logs (and Scanning 250 MB CloudTrail in 31 MiB RAM)"
 },
 {
-"age_hours": 78.11,
+"age_hours": 78.16,
 "comments": 0,
 "kind": "talk",
 "link": "https://dev.to/0xstxrless/how-a-login-form-let-me-become-the-admin-without-a-password-5gd7",
@@ -1769,7 +1769,7 @@
 "title": "How a Login Form Let Me Become the Admin. Without a Password"
 },
 {
-"age_hours": 148.6,
+"age_hours": 148.64,
 "comments": 2,
 "kind": "talk",
 "link": "https://dev.to/0xstxrless/does-your-2fa-actually-check-anything-a-portswigger-lab-said-no-2453",
@@ -1782,7 +1782,7 @@
 "title": "Does Your 2FA Actually Check Anything? (A PortSwigger Lab Said No)"
 },
 {
-"age_hours": 165.04,
+"age_hours": 165.08,
 "comments": 0,
 "kind": "talk",
 "link": "https://dev.to/netopsweekly/i-built-a-64-kb-offline-html-tool-to-redact-cisco-fortinet-and-iis-configs-before-pasting-into-ai-9ee",
@@ -1795,7 +1795,7 @@
 "title": "I built a 64 KB offline HTML tool to redact Cisco, Fortinet, and IIS configs before pasting into AI or TAC tickets"
 },
 {
-"age_hours": 52.13,
+"age_hours": 52.18,
 "comments": 0,
 "kind": "talk",
 "link": "https://dev.to/900_bytes/bye-hijacked-postinstall-and-pth-credential-stealers-replaying-10-real-npm-and-pypi-attacks-2fip",
@@ -1808,7 +1808,7 @@
 "title": "Bye Hijacked postinstall and .pth Credential Stealers: Replaying 10 Real npm and PyPI Attacks Locally (No Cloud Upload)"
 },
 {
-"age_hours": 11.92,
+"age_hours": 11.97,
 "comments": 0,
 "kind": "talk",
 "link": "https://dev.to/surajbeston/our-ai-agent-could-approve-its-own-posts-3ce2",
@@ -1821,7 +1821,7 @@
 "title": "Our AI agent could approve its own posts"
 },
 {
-"age_hours": 167.08,
+"age_hours": 167.13,
 "comments": 4,
 "kind": "talk",
 "link": "https://dev.to/kopekijay11hub/i-removed-a-models-refusals-and-re-ran-every-agent-attack-the-leak-count-didnt-move-102l",
@@ -1834,7 +1834,7 @@
 "title": "I removed a model's refusals and re-ran every agent attack. The leak count didn't move."
 },
 {
-"age_hours": 97.61,
+"age_hours": 97.66,
 "comments": 3,
 "kind": "talk",
 "link": "https://dev.to/cdsecuritylab/a-stolen-app-secret-needs-no-mfa-what-the-ivanti-breach-means-for-your-microsoft-365-tenant-5dc4",
@@ -1847,7 +1847,7 @@
 "title": "A stolen app secret needs no MFA: what the Ivanti breach means for your Microsoft 365 tenant"
 },
 {
-"age_hours": 32.5,
+"age_hours": 32.54,
 "comments": 0,
 "kind": "talk",
 "link": "https://dev.to/purvanshbhatt/scrubbing-logs-before-ai-debugging-deterministic-feistel-stand-ins-and-four-edge-traps-2eg8",
@@ -1860,7 +1860,7 @@
 "title": "Scrubbing Logs Before AI Debugging: Deterministic Feistel Stand-Ins and Four Edge Traps"
 },
 {
-"age_hours": 40.68,
+"age_hours": 40.72,
 "comments": 28,
 "kind": "talk",
 "link": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
@@ -1873,7 +1873,7 @@
 "title": "Trying to Get Hired While AI Writes the Code?"
 },
 {
-"age_hours": 145.84,
+"age_hours": 145.88,
 "comments": 45,
 "kind": "talk",
 "link": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
@@ -1886,7 +1886,7 @@
 "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship"
 },
 {
-"age_hours": 103.12,
+"age_hours": 103.16,
 "comments": 38,
 "kind": "talk",
 "link": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4",
@@ -1899,7 +1899,7 @@
 "title": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop"
 },
 {
-"age_hours": 8.43,
+"age_hours": 8.48,
 "comments": 13,
 "kind": "talk",
 "link": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
@@ -1912,7 +1912,7 @@
 "title": "My AI agent said it cleared two queues. It never made the call."
 },
 {
-"age_hours": 130.6,
+"age_hours": 130.64,
 "comments": 35,
 "kind": "talk",
 "link": "https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d",
@@ -1925,7 +1925,7 @@
 "title": "AI Dev: Specs Don't Work"
 },
 {
-"age_hours": 41.07,
+"age_hours": 41.12,
 "comments": 9,
 "kind": "talk",
 "link": "https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8",
@@ -1938,7 +1938,7 @@
 "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots"
 },
 {
-"age_hours": 8.25,
+"age_hours": 8.29,
 "comments": 6,
 "kind": "talk",
 "link": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
@@ -1951,7 +1951,7 @@
 "title": "OpenAI's researchers couldn't say what their own AI agents decided"
 },
 {
-"age_hours": 80.61,
+"age_hours": 80.66,
 "comments": 73,
 "kind": "talk",
 "link": "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2",
@@ -1964,7 +1964,7 @@
 "title": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens"
 },
 {
-"age_hours": 62.46,
+"age_hours": 62.51,
 "comments": 111,
 "kind": "talk",
 "link": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
@@ -1977,7 +1977,7 @@
 "title": "My AI Wrote a Tutorial. I Trashed It and Started Over."
 },
 {
-"age_hours": 22.33,
+"age_hours": 22.38,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.45912v1",
@@ -1990,7 +1990,7 @@
 "title": "Is Preventing Model Distillation Possible? A Theoretical Perspective"
 },
 {
-"age_hours": 22.56,
+"age_hours": 22.6,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.45896v1",
@@ -2003,7 +2003,7 @@
 "title": "Domain-Specific Attacks are Necessary for Measuring Agent Robustness"
 },
 {
-"age_hours": 25.83,
+"age_hours": 25.88,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.45723v1",
@@ -2016,7 +2016,7 @@
 "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange"
 },
 {
-"age_hours": 27.54,
+"age_hours": 27.59,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.45653v1",
@@ -2029,7 +2029,7 @@
 "title": "More Data Will Not Tell Them Apart: Packet Ambiguity Limits IoT Device Identification"
 },
 {
-"age_hours": 27.71,
+"age_hours": 27.76,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.45647v1",
@@ -2042,7 +2042,7 @@
 "title": "ENS-LLM-IDS: Ensembles of Large Language Models for Network Intrusion Detection"
 },
 {
-"age_hours": 28.22,
+"age_hours": 28.26,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.45632v1",
@@ -2055,7 +2055,7 @@
 "title": "GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions"
 },
 {
-"age_hours": 31.28,
+"age_hours": 31.32,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.45480v1",
@@ -2068,7 +2068,7 @@
 "title": "Why Memorize When You Can Mutate? A Stateless Defense Against Query-Based Black-Box Adversarial Attacks via Learned Model Diversity"
 },
 {
-"age_hours": 32.41,
+"age_hours": 32.45,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.45306v1",
@@ -2081,7 +2081,7 @@
 "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions"
 },
 {
-"age_hours": 32.85,
+"age_hours": 32.9,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.45258v1",
@@ -2094,7 +2094,7 @@
 "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences"
 },
 {
-"age_hours": 33.33,
+"age_hours": 33.37,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.45199v1",
@@ -2107,7 +2107,7 @@
 "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM"
 },
 {
-"age_hours": 34.74,
+"age_hours": 34.79,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.45073v1",
@@ -2120,7 +2120,7 @@
 "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models"
 },
 {
-"age_hours": 34.74,
+"age_hours": 34.79,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.45072v1",
@@ -2133,7 +2133,7 @@
 "title": "TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory"
 },
 {
-"age_hours": 34.95,
+"age_hours": 35.0,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.45046v1",
@@ -2146,7 +2146,7 @@
 "title": "SoK: Economics for Decentralization"
 },
 {
-"age_hours": 35.18,
+"age_hours": 35.22,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.45023v1",
@@ -2159,7 +2159,7 @@
 "title": "Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers"
 },
 {
-"age_hours": 37.86,
+"age_hours": 37.9,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.44796v1",
@@ -2172,7 +2172,7 @@
 "title": "Does Noise Hide the Prompt? Provable Injectivity and Prompt Recovery in Diffusion Language Models"
 },
 {
-"age_hours": 38.08,
+"age_hours": 38.12,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.44778v1",
@@ -2185,7 +2185,7 @@
 "title": "Gibberish Detector: High-Accuracy Text Classification Model"
 },
 {
-"age_hours": 40.23,
+"age_hours": 40.28,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.44616v1",
@@ -2198,7 +2198,7 @@
 "title": "PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair"
 },
 {
-"age_hours": 40.62,
+"age_hours": 40.67,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.44592v1",
@@ -2211,7 +2211,7 @@
 "title": "The Price of Joint Differential Privacy in Bandits"
 },
 {
-"age_hours": 43.18,
+"age_hours": 43.23,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.44411v1",
@@ -2224,7 +2224,7 @@
 "title": "RenderMark: Watermarking Provenance from LLM-Generated Code to Video"
 },
 {
-"age_hours": 43.65,
+"age_hours": 43.7,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.44375v1",
@@ -2237,7 +2237,7 @@
 "title": "Grant Once, Revoke Everywhere: Cross-Application AI Agent Authorization via On-Chain Credentials"
 },
 {
-"age_hours": 46.12,
+"age_hours": 46.16,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.44242v1",
@@ -2250,7 +2250,7 @@
 "title": "Behavior-Aware Explainable AI for IoMT Intrusion Detection Under Cross-Attack-Family and Cross-Dataset Shift"
 },
 {
-"age_hours": 50.89,
+"age_hours": 50.94,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.44038v1",
@@ -2263,7 +2263,7 @@
 "title": "Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling"
 },
 {
-"age_hours": 53.43,
+"age_hours": 53.47,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.43974v1",
@@ -2276,7 +2276,7 @@
 "title": "AEGIS: On-Device, Reversible Redaction of Client Information in Lawyers' Prompts to Cloud Language Models"
 },
 {
-"age_hours": 58.98,
+"age_hours": 59.03,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.43714v1",
@@ -2289,7 +2289,7 @@
 "title": "Business Context Inference for Autonomous Cyber Defense"
 },
 {
-"age_hours": 59.5,
+"age_hours": 59.54,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.43682v1",
@@ -2302,7 +2302,7 @@
 "title": "You Can't Read My Mind: Non-interactive Secure Autoregressive LLM Inference"
 },
 {
-"age_hours": 60.34,
+"age_hours": 60.39,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.43636v1",
@@ -2315,7 +2315,7 @@
 "title": "CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees"
 },
 {
-"age_hours": 63.14,
+"age_hours": 63.18,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.43469v1",
@@ -2328,7 +2328,7 @@
 "title": "EGAT-KAN: Edge-Aware Graph Attention Kolmogorov-Arnold Network for Intrusion Detection"
 },
 {
-"age_hours": 63.89,
+"age_hours": 63.94,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.43448v1",
@@ -2341,7 +2341,7 @@
 "title": "Blinding Production Activation Monitors with Attacker-Chosen Span Boundaries"
 },
 {
-"age_hours": 65.95,
+"age_hours": 65.99,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.43371v1",
@@ -2354,7 +2354,7 @@
 "title": "Knock! Knock! Nobody Home: KV Pages Evicted for Good, Revealing Only Length"
 },
 {
-"age_hours": 66.54,
+"age_hours": 66.59,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.43355v1",
@@ -2367,7 +2367,7 @@
 "title": "Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs"
 },
 {
-"age_hours": 67.4,
+"age_hours": 67.45,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.43320v1",
@@ -2380,7 +2380,7 @@
 "title": "AgentOS Governance: Approval, Scope, and Kill-Switch Architecture for Autonomous AI Agents in Regulated Finance"
 },
 {
-"age_hours": 74.23,
+"age_hours": 74.28,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.43089v1",
@@ -2393,7 +2393,7 @@
 "title": "Few-Shot Backdoors in Radiology Report Generation"
 },
 {
-"age_hours": 77.79,
+"age_hours": 77.84,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.43034v1",
@@ -2406,7 +2406,7 @@
 "title": "Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks"
 },
 {
-"age_hours": 82.99,
+"age_hours": 83.03,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.42893v1",
@@ -2419,7 +2419,7 @@
 "title": "Coherent photonic random number generation using the complex electric-field amplitude of a chaotic semiconductor laser"
 },
 {
-"age_hours": 91.22,
+"age_hours": 91.26,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.42603v1",
@@ -2432,7 +2432,7 @@
 "title": "Failure Is Not a Score: When LLM-Agent Benchmarks Count Broken Runs"
 },
 {
-"age_hours": 92.0,
+"age_hours": 92.04,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.42575v1",
@@ -2445,7 +2445,7 @@
 "title": "Testing Safeguards in Claude and GPT"
 },
 {
-"age_hours": 108.62,
+"age_hours": 108.67,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.42163v1",
@@ -2458,7 +2458,7 @@
 "title": "Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition"
 },
 {
-"age_hours": 119.19,
+"age_hours": 119.24,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.41719v1",
@@ -2471,7 +2471,7 @@
 "title": "Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection"
 },
 {
-"age_hours": 119.52,
+"age_hours": 119.57,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.41698v1",
@@ -2484,7 +2484,7 @@
 "title": "Lightweight Audio Deepfake Detection with Robust Cross-Dataset Generalization"
 },
 {
-"age_hours": 122.23,
+"age_hours": 122.27,
 "comments": 0,
 "kind": "build",
 "link": "https://arxiv.org/abs/2612.41615v1",
@@ -2497,11 +2497,11 @@
 "title": "Security of Subagent Delegation in Coding Agents: Risk Depends on the Model and the Attack"
 },
 {
-"age_hours": 151.8,
+"age_hours": 151.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.40603",
-"points": 1,
+"points": 2,
 "points_at": "https://arxiv.org/abs/2612.40603",
 "posted": "2026-12-23T19:00:00Z",
 "site": "Hugging Face",
@@ -2510,7 +2510,7 @@
 "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.45409",
@@ -2523,7 +2523,7 @@
 "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.45348",
@@ -2536,7 +2536,7 @@
 "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis"
 },
 {
-"age_hours": 79.8,
+"age_hours": 79.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.43788",
@@ -2549,7 +2549,7 @@
 "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement"
 },
 {
-"age_hours": 151.8,
+"age_hours": 151.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.40754",
@@ -2562,7 +2562,7 @@
 "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.45377",
@@ -2575,7 +2575,7 @@
 "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.45408",
@@ -2588,7 +2588,7 @@
 "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction"
 },
 {
-"age_hours": 151.8,
+"age_hours": 151.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.41484",
@@ -2601,7 +2601,7 @@
 "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.45073",
@@ -2614,7 +2614,7 @@
 "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models"
 },
 {
-"age_hours": 415.8,
+"age_hours": 415.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.21216",
@@ -2627,7 +2627,7 @@
 "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs"
 },
 {
-"age_hours": 319.8,
+"age_hours": 319.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.31372",
@@ -2640,7 +2640,7 @@
 "title": "Social Robots and Loneliness: A Meta-Analysis"
 },
 {
-"age_hours": 103.8,
+"age_hours": 103.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.42892",
@@ -2653,7 +2653,7 @@
 "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction"
 },
 {
-"age_hours": 103.8,
+"age_hours": 103.85,
 "comments": 3,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.42984",
@@ -2666,7 +2666,7 @@
 "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation"
 },
 {
-"age_hours": 199.8,
+"age_hours": 199.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.37636",
@@ -2679,7 +2679,7 @@
 "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.44197",
@@ -2692,7 +2692,7 @@
 "title": "Contextual Person Search with Extended Identity"
 },
 {
-"age_hours": 127.8,
+"age_hours": 127.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.41896",
@@ -2705,7 +2705,7 @@
 "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.44518",
@@ -2718,7 +2718,7 @@
 "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.44265",
@@ -2731,7 +2731,7 @@
 "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation"
 },
 {
-"age_hours": 271.8,
+"age_hours": 271.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.31986",
@@ -2744,7 +2744,7 @@
 "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.45296",
@@ -2757,7 +2757,7 @@
 "title": "OMNIVIA Technical Report"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.45136",
@@ -2770,7 +2770,7 @@
 "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.45090",
@@ -2783,7 +2783,7 @@
 "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 3,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.44332",
@@ -2796,7 +2796,7 @@
 "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration"
 },
 {
-"age_hours": 79.8,
+"age_hours": 79.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.44020",
@@ -2809,7 +2809,7 @@
 "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.45079",
@@ -2822,7 +2822,7 @@
 "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader"
 },
 {
-"age_hours": 199.8,
+"age_hours": 199.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.37771",
@@ -2835,7 +2835,7 @@
 "title": "Decision Assistants"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.44391",
@@ -2848,7 +2848,7 @@
 "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.44940",
@@ -2861,7 +2861,7 @@
 "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.45387",
@@ -2874,7 +2874,7 @@
 "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation"
 },
 {
-"age_hours": 271.8,
+"age_hours": 271.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.32309",
@@ -2887,7 +2887,7 @@
 "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.44439",
@@ -2900,7 +2900,7 @@
 "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction"
 },
 {
-"age_hours": 103.8,
+"age_hours": 103.85,
 "comments": 3,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.42665",
@@ -2913,7 +2913,7 @@
 "title": "FileMem: Remembering Personal Files at the Right Level of Detail"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.44721",
@@ -2926,7 +2926,7 @@
 "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 4,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.44397",
@@ -2939,7 +2939,7 @@
 "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models"
 },
 {
-"age_hours": 127.8,
+"age_hours": 127.85,
 "comments": 1,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.41976",
@@ -2952,7 +2952,7 @@
 "title": "Real-Time Computer Use Agents with Asymmetric Self-Play"
 },
 {
-"age_hours": 55.8,
+"age_hours": 55.85,
 "comments": 4,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.44071",
@@ -2965,7 +2965,7 @@
 "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose"
 },
 {
-"age_hours": 103.8,
+"age_hours": 103.85,
 "comments": 4,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.42483",
@@ -2978,7 +2978,7 @@
 "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance"
 },
 {
-"age_hours": 199.8,
+"age_hours": 199.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.27445",
@@ -2991,7 +2991,7 @@
 "title": "Improving Generalist Policies via Contrastive Flow at Test-Time"
 },
 {
-"age_hours": 175.8,
+"age_hours": 175.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.38874",
@@ -3004,7 +3004,7 @@
 "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers"
 },
 {
-"age_hours": 127.8,
+"age_hours": 127.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.42338",
@@ -3017,7 +3017,7 @@
 "title": "Code2World2Action: Code-Guided World Action Models"
 },
 {
-"age_hours": 127.8,
+"age_hours": 127.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.41890",
@@ -3030,7 +3030,7 @@
 "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents"
 },
 {
-"age_hours": 127.8,
+"age_hours": 127.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.42213",
@@ -3043,7 +3043,7 @@
 "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views"
 },
 {
-"age_hours": 151.8,
+"age_hours": 151.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.40160",
@@ -3056,7 +3056,7 @@
 "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS"
 },
 {
-"age_hours": 175.8,
+"age_hours": 175.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.38166",
@@ -3069,7 +3069,7 @@
 "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills"
 },
 {
-"age_hours": 327.0,
+"age_hours": 327.05,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.27322",
@@ -3082,11 +3082,11 @@
 "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages"
 },
 {
-"age_hours": 151.8,
+"age_hours": 151.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.40950",
-"points": 1,
+"points": 2,
 "points_at": "https://arxiv.org/abs/2612.40950",
 "posted": "2026-12-23T19:00:00Z",
 "site": "Hugging Face",
@@ -3095,7 +3095,7 @@
 "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos"
 },
 {
-"age_hours": 271.8,
+"age_hours": 271.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.32646",
@@ -3108,7 +3108,7 @@
 "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences"
 },
 {
-"age_hours": 151.8,
+"age_hours": 151.85,
 "comments": 6,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.40707",
@@ -3121,7 +3121,7 @@
 "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests"
 },
 {
-"age_hours": 151.8,
+"age_hours": 151.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.41448",
@@ -3134,7 +3134,7 @@
 "title": "Motion World Models for Robot Control"
 },
 {
-"age_hours": 151.8,
+"age_hours": 151.85,
 "comments": 2,
 "kind": "build",
 "link": "https://huggingface.co/papers/2612.40750",
@@ -3147,6 +3147,6 @@
 "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs"
 }
 ],
-"read_at": "2026-12-30T02:48:05Z",
+"read_at": "2026-12-30T02:50:46Z",
 "version": "0.1"
 }

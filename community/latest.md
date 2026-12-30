@@ -1,6 +1,6 @@
 # Community digest for 2026-12-30
 
-Made by the community collector at 2026-12-30 02:48 UTC. Version 0.1.
+Made by the community collector at 2026-12-30 02:50 UTC. Version 0.1.
 HEALTH: 11 of 11 switched-on sources OK.
 
 What this file is: a list of what people on public community sites are discussing, asking and building around AI, cybersecurity and AI security. It shows where the talk is and how big it is. It is not a list of facts.
@@ -28,7 +28,7 @@ Threads, questions and projects on the three subjects that each site listed in i
 - [Hacker News] Check if Claude Desktop's hidden device check ran on your computer | 1128 points, 384 comments | 2026-12-28 | thread: https://news.ycombinator.com/item?id=51093851 | points at: https://github.com/LayoutXML/Umber-Finch-check
 - [Hacker News] I'm starting to feel like I need a lawyer present when talking to Claude | 910 points, 408 comments | 2026-12-29 | thread: https://news.ycombinator.com/item?id=51104148 | points at: https://twitter.com/dennisivy11/status/2137618379943084101
 - [Hacker News] The Mind of a DeepSeek Engineer | 873 points, 414 comments | 2026-12-28 | thread: https://news.ycombinator.com/item?id=51093131 | points at: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
-- [Hacker News] Why Anthropic is a bad company | 643 points, 286 comments | 2026-12-29 | thread: https://news.ycombinator.com/item?id=51107845 | points at: https://osano.ai/words/anthropic-is-evil
+- [Hacker News] Why Anthropic is a bad company | 643 points, 287 comments | 2026-12-29 | thread: https://news.ycombinator.com/item?id=51107845 | points at: https://osano.ai/words/anthropic-is-evil
 - [Hacker News] Anthropic removes Claude feature that silently scanned your devices | 629 points, 254 comments | 2026-12-29 | thread: https://news.ycombinator.com/item?id=51101985 | points at: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
 - [Hacker News] Every "rogue AI" incident was prompted to go rogue | 462 points, 234 comments | 2026-12-29 | thread: https://news.ycombinator.com/item?id=51098769 | points at: https://emeraldbook.org/news/dec-2526-2/
 - [Hacker News] SomebodyGPT – Humans Replace AI | 398 points, 181 comments | 2026-12-28 | thread: https://news.ycombinator.com/item?id=51086663 | points at: https://somebodygpt.com/
@@ -63,7 +63,7 @@ Threads, questions and projects on the three subjects that each site listed in i
 
 ### Discussions, biggest first
 
-- [Hacker News] A 26-year-old glibc bug that gives you root without a password | 784 points, 312 comments | 2026-12-29 | thread: https://news.ycombinator.com/item?id=51109070 | points at: https://wakefield.co/research/glibc-local-privilege-escalation
+- [Hacker News] A 26-year-old glibc bug that gives you root without a password | 786 points, 313 comments | 2026-12-29 | thread: https://news.ycombinator.com/item?id=51109070 | points at: https://wakefield.co/research/glibc-local-privilege-escalation
 - [Hacker News] Major breach of Ansible's official registry | 649 points, 187 comments | 2026-12-28 | thread: https://news.ycombinator.com/item?id=51090466 | points at: https://lava.security/blog/ansible-galaxy-compromise
 - [Hacker News] A SpaceX Odyssey: Hacking the Starlink User Terminal | 318 points, 130 comments | 2026-12-28 | thread: https://news.ycombinator.com/item?id=51086990 | points at: https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/
 - [Hacker News] We have forgotten that privacy is a means, not a goal [video] | 155 points, 77 comments | 2026-12-29 | thread: https://news.ycombinator.com/item?id=51108394 | points at: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal
