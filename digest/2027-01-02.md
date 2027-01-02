@@ -1,6 +1,6 @@
 # Daily research digest: 2027-01-02
 
-Made by the collector at 2027-01-02 01:58 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
+Made by the collector at 2027-01-02 02:12 UTC. Window: about the last 96 hours. Items marked NEW are from about the last 48 hours. Sources that give a date with no time are counted from midnight UTC.
 
 **HEALTH: 39 of 41 switched-on sources OK.** 4 more switched off.
 ATTENTION, a source needs a look: California breach filings has only old items (newest item is 12 days old).
@@ -14,10 +14,10 @@ The Note column of the table and everything under the section and source heading
 
 ## 1. AI
 - NEW 2027-01-01 | Analysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none (Ziqian Zhong/LessWrong) | https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking | Techmeme. 262 points and 95 comments on Hacker News, https://news.ycombinator.com/item?id=51148557.
-- NEW 2027-01-01 | Ask HN: What career will you switch to when AI replaces developers? | https://news.ycombinator.com/item?id=51146328 | Hacker News front page, 100 points or more. 416 points and 876 comments on Hacker News, https://news.ycombinator.com/item?id=51146328.
-- NEW 2027-01-01 | The frustrations of Show HN in the AI age | https://timjansen.id/p/feed/post/21 | Hacker News front page, 100 points or more. 295 points and 183 comments on Hacker News, https://news.ycombinator.com/item?id=51147905.
-- NEW 2027-01-01 | Ask HN: What tools are you using to avoid AI lock in? | https://news.ycombinator.com/item?id=51147014 | Hacker News front page, 100 points or more. 273 points and 251 comments on Hacker News, https://news.ycombinator.com/item?id=51147014.
-- NEW 2027-01-01 | Detecting speech without AI in just 18 KiB of C | https://arxiv.org/abs/2612.49265 | Hacker News front page, 100 points or more. 141 points and 28 comments on Hacker News, https://news.ycombinator.com/item?id=51152038.
+- NEW 2027-01-01 | Ask HN: What career will you switch to when AI replaces developers? | https://news.ycombinator.com/item?id=51146328 | Hacker News front page, 100 points or more. 419 points and 887 comments on Hacker News, https://news.ycombinator.com/item?id=51146328.
+- NEW 2027-01-01 | The frustrations of Show HN in the AI age | https://timjansen.id/p/feed/post/21 | Hacker News front page, 100 points or more. 297 points and 187 comments on Hacker News, https://news.ycombinator.com/item?id=51147905.
+- NEW 2027-01-01 | Ask HN: What tools are you using to avoid AI lock in? | https://news.ycombinator.com/item?id=51147014 | Hacker News front page, 100 points or more. 282 points and 256 comments on Hacker News, https://news.ycombinator.com/item?id=51147014.
+- NEW 2027-01-01 | Detecting speech without AI in just 18 KiB of C | https://arxiv.org/abs/2612.49265 | Hacker News front page, 100 points or more. 148 points and 29 comments on Hacker News, https://news.ycombinator.com/item?id=51152038.
 - NEW 2027-01-01 | 2026 in LLMs: The year of tools in a loop | https://simonwillison.net/2027/Jan/1/2026-in-llms/ | Simon Willison's blog. 2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been...
 - NEW 2027-01-01 | PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire) | https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/ | Techmeme.
 - NEW 2027-01-01 | A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge) | https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027 | Techmeme.
@@ -36,7 +36,7 @@ New coverage of stories an earlier digest already showed:
 - (25 stories an earlier digest already showed are not repeated)
 
 ## 2. Cybersecurity
-- NEW 2027-01-01 | Chongqing on Cyberpunk 35mm | https://shellzine.net/chongqing-on-cyberpunk-35mm/ | Hacker News front page, 100 points or more. 207 points and 54 comments on Hacker News, https://news.ycombinator.com/item?id=51148479.
+- NEW 2027-01-01 | Chongqing on Cyberpunk 35mm | https://shellzine.net/chongqing-on-cyberpunk-35mm/ | Hacker News front page, 100 points or more. 208 points and 54 comments on Hacker News, https://news.ycombinator.com/item?id=51148479.
 - NEW 2026-12-31 | Plaud – Cybersecurity Incident | https://security.plaud.ai/notice | Hacker News: AI security, 50 points or more. 55 points and 19 comments on Hacker News, https://news.ycombinator.com/item?id=51140232.
 - NEW 2027-01-01 | Friday Squid Blogging: New Information on Prehistoric Squid Ancestors | https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html | Schneier on Security. Interesting article. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.
 - NEW 2027-01-01 | New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies | https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/ | BleepingComputer. A new iOS 27 exploit kit named "d0wnp0ur" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...].
